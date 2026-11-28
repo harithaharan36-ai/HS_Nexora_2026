@@ -1,0 +1,247 @@
+{
+  "approved_plan": "Keep one ZIP + HTML; delete duplicate/old ZIPs and QA image screenshots only",
+  "removed": [
+    {
+      "path": "/home/user/HS-Nexora-Vercel-Fixed.zip",
+      "bytes": 46264356
+    },
+    {
+      "path": "/home/user/HS-Nexora-Website.zip",
+      "bytes": 9407039
+    },
+    {
+      "path": "/home/user/qa/Screenshot 2026-11-27 223113.png",
+      "bytes": 40737
+    },
+    {
+      "path": "/home/user/qa/Screenshot 2026-11-27 223315.png",
+      "bytes": 32428
+    },
+    {
+      "path": "/home/user/qa/Screenshot 2026-11-27 223516.png",
+      "bytes": 10142
+    },
+    {
+      "path": "/home/user/qa/Screenshot 2026-11-27 223830.png",
+      "bytes": 25496
+    },
+    {
+      "path": "/home/user/qa/admin-login.png",
+      "bytes": 220545
+    },
+    {
+      "path": "/home/user/qa/ai-social-contact-mobile.png",
+      "bytes": 120739
+    },
+    {
+      "path": "/home/user/qa/ai-video-services-desktop.png",
+      "bytes": 165247
+    },
+    {
+      "path": "/home/user/qa/ai-video-services-mobile.png",
+      "bytes": 159783
+    },
+    {
+      "path": "/home/user/qa/ai-web-project-screenshot.png",
+      "bytes": 252740
+    },
+    {
+      "path": "/home/user/qa/blank-form-live/live-order-confirmation.png",
+      "bytes": 168365
+    },
+    {
+      "path": "/home/user/qa/cta.png",
+      "bytes": 120170
+    },
+    {
+      "path": "/home/user/qa/desktop-final.png",
+      "bytes": 555977
+    },
+    {
+      "path": "/home/user/qa/desktop-full.png",
+      "bytes": 1970792
+    },
+    {
+      "path": "/home/user/qa/desktop-top.png",
+      "bytes": 546412
+    },
+    {
+      "path": "/home/user/qa/food-posters-desktop.png",
+      "bytes": 1014471
+    },
+    {
+      "path": "/home/user/qa/food-posters-mobile.png",
+      "bytes": 212799
+    },
+    {
+      "path": "/home/user/qa/free-demo-desktop.png",
+      "bytes": 122945
+    },
+    {
+      "path": "/home/user/qa/free-demo-mobile.png",
+      "bytes": 121305
+    },
+    {
+      "path": "/home/user/qa/hero-after.png",
+      "bytes": 547905
+    },
+    {
+      "path": "/home/user/qa/hero-during.png",
+      "bytes": 547799
+    },
+    {
+      "path": "/home/user/qa/hs-web-studio-screenshot.png",
+      "bytes": 1285818
+    },
+    {
+      "path": "/home/user/qa/html-export-creative.png",
+      "bytes": 190114
+    },
+    {
+      "path": "/home/user/qa/inquiry-consent-checked.png",
+      "bytes": 104117
+    },
+    {
+      "path": "/home/user/qa/inquiry-consent-unchecked.png",
+      "bytes": 92968
+    },
+    {
+      "path": "/home/user/qa/live-order-confirmation.png",
+      "bytes": 168520
+    },
+    {
+      "path": "/home/user/qa/logos-desktop.png",
+      "bytes": 258142
+    },
+    {
+      "path": "/home/user/qa/logos-standalone.png",
+      "bytes": 258142
+    },
+    {
+      "path": "/home/user/qa/mobile-full.png",
+      "bytes": 1225194
+    },
+    {
+      "path": "/home/user/qa/mobile-top.png",
+      "bytes": 234656
+    },
+    {
+      "path": "/home/user/qa/new-logos-desktop.png",
+      "bytes": 270075
+    },
+    {
+      "path": "/home/user/qa/order-blank-desktop.png",
+      "bytes": 280948
+    },
+    {
+      "path": "/home/user/qa/order-blank-mobile.png",
+      "bytes": 119429
+    },
+    {
+      "path": "/home/user/qa/order-colours.png",
+      "bytes": 255172
+    },
+    {
+      "path": "/home/user/qa/order-mobile.png",
+      "bytes": 103372
+    },
+    {
+      "path": "/home/user/qa/order-service-buttons-tablet.png",
+      "bytes": 333545
+    },
+    {
+      "path": "/home/user/qa/order-service-buttons.png",
+      "bytes": 557078
+    },
+    {
+      "path": "/home/user/qa/order-top.png",
+      "bytes": 323978
+    },
+    {
+      "path": "/home/user/qa/portfolio-websites-desktop.png",
+      "bytes": 490357
+    },
+    {
+      "path": "/home/user/qa/portfolio-websites-mobile.png",
+      "bytes": 143301
+    },
+    {
+      "path": "/home/user/qa/positive-vibe-screenshot.png",
+      "bytes": 76638
+    },
+    {
+      "path": "/home/user/qa/poster-IEEE Student Branch.png",
+      "bytes": 151556
+    },
+    {
+      "path": "/home/user/qa/poster-IEEE.png",
+      "bytes": 96779
+    },
+    {
+      "path": "/home/user/qa/poster-To (7).png",
+      "bytes": 165524
+    },
+    {
+      "path": "/home/user/qa/poster-d29b8a1c-47b1-4e74-ad69-087cee928e21.png",
+      "bytes": 145404
+    },
+    {
+      "path": "/home/user/qa/poster-modal.png",
+      "bytes": 1001609
+    },
+    {
+      "path": "/home/user/qa/posters-desktop.png",
+      "bytes": 474092
+    },
+    {
+      "path": "/home/user/qa/posters-live-recheck.png",
+      "bytes": 485018
+    },
+    {
+      "path": "/home/user/qa/posters-mobile.png",
+      "bytes": 137931
+    },
+    {
+      "path": "/home/user/qa/posters-recheck-mobile.png",
+      "bytes": 137225
+    },
+    {
+      "path": "/home/user/qa/production-full.png",
+      "bytes": 2142122
+    },
+    {
+      "path": "/home/user/qa/thambi-creative-desktop.png",
+      "bytes": 190124
+    },
+    {
+      "path": "/home/user/qa/thambi-creative-mobile.png",
+      "bytes": 70777
+    },
+    {
+      "path": "/home/user/qa/thambi-live-original.png",
+      "bytes": 279825
+    },
+    {
+      "path": "/home/user/qa/vercel-live-large-order/live-order-confirmation.png",
+      "bytes": 168772
+    },
+    {
+      "path": "/home/user/qa/vercel-live-order/live-order-confirmation.png",
+      "bytes": 169002
+    },
+    {
+      "path": "/home/user/qa/waste2worth-final-attempt.png",
+      "bytes": 41516
+    },
+    {
+      "path": "/home/user/qa/waste2worth-screenshot.png",
+      "bytes": 41313
+    }
+  ],
+  "freed_bytes": 75298345,
+  "snapshot_eligible_bytes": 123422665,
+  "remaining_file_count": 308,
+  "unchanged_retained_baseline_files": 306,
+  "integrity_errors": [],
+  "current_zip_integrity": "passed; every packaged file matches workspace"
+}

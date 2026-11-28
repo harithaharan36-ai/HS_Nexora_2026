@@ -1,0 +1,19 @@
+{
+  "testedAt": "2026-11-27T16:18:03.175Z",
+  "realDatabase": true,
+  "externalWhatsAppDelivery": "Not attempted — official destination intercepted in browser; customer must press Send.",
+  "passed": true,
+  "testOrderId": "HSN-20261127-FE6C4458E6",
+  "sevenSectionsVerified": true,
+  "exactHexAndFontsVerified": true,
+  "privateFileRoundTrip": true,
+  "anonymousReadWriteAndDownloadBlocked": true,
+  "signedFileAccessVerified": true,
+  "duplicateSubmitPrevented": true,
+  "retryReturnsSameOrder": true,
+  "directRouteRefresh": true,
+  "whatsappNavigationAfterDatabaseResponse": true,
+  "whatsappDestination": "919487315766",
+  "messageEncodingVerified": true,
+  "testArtifactsRemoved": true
+}

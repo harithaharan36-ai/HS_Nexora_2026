@@ -1,0 +1,25 @@
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { memoryPersistence } from './persistence-fixture.js';
+import { createApp } from '../server/app.js';
+let service, server, base, store;
+before(async () => { store=memoryPersistence(); service = createApp({ env:{}, ...store, minimumAge:0 }); server = await new Promise(resolve => { const s = service.app.listen(0, '127.0.0.1', () => resolve(s)); }); base = `http://127.0.0.1:${server.address().port}`; });
+after(async () => { await new Promise(resolve => server.close(resolve)); service.close(); });
+const token = async () => (await (await fetch(`${base}/api/inquiry-token`)).json()).token;
+const valid = async () => ({ name: 'Demo Test', email: 'test@example.com', whatsapp: '+91 98765 43210', service: 'Website Development', description: 'This is an automated test inquiry, not a real customer.', website: '', consent: true, token: await token() });
+const post = payload => fetch(`${base}/api/inquiries`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+test('health reports the configured Supabase repository', async () => { const res = await fetch(`${base}/api/health`); assert.equal(res.status, 200); assert.equal((await res.json()).storage, 'supabase'); });
+test('valid inquiry is stored before confirmation; no invented notification', async () => { const input = await valid(); const res = await post(input); assert.equal(res.status, 201); const body = await res.json(); assert.equal(body.stored, true); assert.equal(body.notification, 'not_configured'); const row = store.rows.get(body.id); assert.equal(row.email, input.email); assert.equal(row.name, 'Demo Test'); });
+test('rejects invalid email without insertion', async () => { const res = await post({ ...await valid(), email: 'not-email' }); assert.equal(res.status, 400); assert.ok((await res.json()).errors.email); });
+test('honeypot blocks spam without fake success', async () => { const res = await post({ ...await valid(), website: 'bot.example' }); assert.equal(res.status, 400); });
+test('consent is required', async () => { const res = await post({ ...await valid(), consent: false }); assert.equal(res.status, 400); });
+test('invalid session fails honestly', async () => { const res = await post({ ...await valid(), token: 'a'.repeat(48) }); assert.equal(res.status, 403); });
+test('one-use tokens prevent duplicate replay', async () => { // separate IP gives this scenario its own rate-limit window
+ const headers = { 'Content-Type': 'application/json', 'X-Forwarded-For': '192.0.2.8' };
+ const t = (await (await fetch(`${base}/api/inquiry-token`, { headers })).json()).token;
+ const data = { ...await valid(), token:t }; const first = await fetch(`${base}/api/inquiries`, { method:'POST', headers, body:JSON.stringify(data) }); assert.equal(first.status,201);
+ const replay = await fetch(`${base}/api/inquiries`, { method:'POST', headers, body:JSON.stringify(data) }); assert.equal(replay.status,403);
+});
+test('rate limiter rejects further submissions', async () => { await post(await valid()); const res = await post(await valid()); assert.equal(res.status, 429); assert.ok((await res.json()).message.includes('15 minutes')); });
+test('cross-site POST is blocked', async () => { const res = await fetch(`${base}/api/inquiries`, { method:'POST', headers:{'Content-Type':'application/json','Sec-Fetch-Site':'cross-site'}, body:'{}' }); assert.equal(res.status,403); });
+test('private inquiries are not publicly listed', async () => { const res = await fetch(`${base}/api/inquiries`); assert.equal(res.status,404); });

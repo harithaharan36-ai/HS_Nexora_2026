@@ -1,0 +1,15 @@
+
+Running 10 tests using 1 worker
+
+  ✓   1 tests/portfolio.spec.js:10:1 › four live projects appear in All and Websites while Bloom and all original filters remain (4.2s)
+  ✓   2 tests/portfolio.spec.js:21:1 › each new preview and View Project action opens the exact URL in a new tab (intercepted destinations) (2.6s)
+  ✓   3 tests/portfolio.spec.js:34:1 › all project previews load in the original card proportions across desktop, tablet and mobile (3.6s)
+  ✓   4 tests/poster-inquiry.spec.js:14:1 › all four uploaded posters show intact originals in the preview dialog (3.8s)
+  ✓   5 tests/poster-inquiry.spec.js:19:1 › poster previews keep uncropped proportions and no overflow on mobile, tablet and desktop (4.9s)
+  ✓   6 tests/poster-inquiry.spec.js:23:1 › exact consent sentence controls whether Submit Inquiry exists (992ms)
+  ✓   7 tests/poster-inquiry.spec.js:26:1 › WhatsApp opens only after confirmed save with a manual-send explanation and blocked-popup retry (1.5s)
+  ✓   8 tests/poster-inquiry.spec.js:33:79 › storage failure retains customer details and never opens WhatsApp (1.2s)
+  ✓   9 tests/poster-inquiry.spec.js:33:79 › unconfirmed success retains customer details and never opens WhatsApp (1.3s)
+  ✓  10 tests/poster-inquiry.spec.js:33:79 › network failure retains customer details and never opens WhatsApp (1.3s)
+
+  10 passed (26.3s)

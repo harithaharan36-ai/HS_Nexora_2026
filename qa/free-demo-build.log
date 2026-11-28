@@ -1,0 +1,29 @@
+
+> hs-nexora-studio@2.0.0 build
+> vite build
+
+vite v6.4.6 building for production...
+transforming...
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2101 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                      1.03 kB │ gzip:   0.54 kB
+dist/assets/order-BvhVgvro.css      80.11 kB │ gzip:  15.85 kB
+dist/assets/index-BnbrgSsZ.css      80.17 kB │ gzip:  18.49 kB
+dist/assets/AdminPage-DDvIWDFx.js   14.94 kB │ gzip:   5.04 kB
+dist/assets/order-C7t-bS-1.js       18.45 kB │ gzip:   6.34 kB
+dist/assets/OrderPage-DyOK0NhL.js  149.55 kB │ gzip:  47.04 kB
+dist/assets/index-C_E-2BEJ.js      451.44 kB │ gzip: 142.63 kB
+✓ built in 4.37s

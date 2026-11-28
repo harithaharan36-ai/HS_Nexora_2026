@@ -1,0 +1,21 @@
+
+Running 16 tests using 1 worker
+
+  ✓   1 tests/logos.spec.js:6:1 › four new logos appear in Logos and All while Aureum and every other category remain (3.2s)
+  ✓   2 tests/logos.spec.js:13:1 › all four logo originals open at correct proportions and inquiry maps to Logo Design (4.1s)
+  ✓   3 tests/logos.spec.js:18:1 › new logos are uncropped at five responsive widths and the original HS Nexora brand remains intact (3.3s)
+  ✓   4 tests/portfolio.spec.js:10:1 › four live projects appear in All and Websites while Bloom and the requested filters remain (3.4s)
+  ✓   5 tests/portfolio.spec.js:21:1 › each new preview and View Project action opens the exact URL in a new tab (intercepted destinations) (2.4s)
+  ✓   6 tests/portfolio.spec.js:34:1 › all project previews load in the original card proportions across desktop, tablet and mobile (3.6s)
+  ✓   7 tests/poster-inquiry.spec.js:14:1 › all six uploaded posters show intact originals in the preview dialog (5.7s)
+  ✓   8 tests/poster-inquiry.spec.js:19:1 › poster previews keep uncropped proportions and no overflow on mobile, tablet and desktop (6.5s)
+  ✓   9 tests/poster-inquiry.spec.js:23:1 › exact consent sentence controls whether Submit Inquiry exists (1.2s)
+  ✓  10 tests/poster-inquiry.spec.js:26:1 › WhatsApp opens only after confirmed save with a manual-send explanation and blocked-popup retry (1.7s)
+  ✓  11 tests/poster-inquiry.spec.js:33:79 › storage failure retains customer details and never opens WhatsApp (1.4s)
+  ✓  12 tests/poster-inquiry.spec.js:33:79 › unconfirmed success retains customer details and never opens WhatsApp (1.4s)
+  ✓  13 tests/poster-inquiry.spec.js:33:79 › network failure retains customer details and never opens WhatsApp (1.3s)
+  ✓  14 tests/thambi-sorry.spec.js:6:1 › Thambi Sorry appears once in All and Creative Designs, never Websites, with all other filters intact (3.0s)
+  ✓  15 tests/thambi-sorry.spec.js:13:1 › both project actions open the exact Thambi Sorry URL in a new tab without an opener (1.7s)
+  ✓  16 tests/thambi-sorry.spec.js:23:1 › new screenshot card preserves dimensions and responsive layout on desktop, tablet and mobile (2.2s)
+
+  16 passed (47.2s)

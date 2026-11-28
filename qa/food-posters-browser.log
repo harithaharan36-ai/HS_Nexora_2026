@@ -1,0 +1,21 @@
+
+Running 16 tests using 1 worker
+
+  ✓   1 tests/logos.spec.js:5:1 › uploaded logo photos are absent from All and Logos while Aureum and other filters remain (2.9s)
+  ✓   2 tests/logos.spec.js:11:1 › remaining Aureum preview and Logo Design inquiry behavior still work (1.6s)
+  ✓   3 tests/logos.spec.js:14:1 › Logos filter remains responsive and the HS Nexora brand logo still loads (2.4s)
+  ✓   4 tests/portfolio.spec.js:10:1 › four live projects appear in All and Websites while Bloom and the requested filters remain (4.3s)
+  ✓   5 tests/portfolio.spec.js:21:1 › each new preview and View Project action opens the exact URL in a new tab (intercepted destinations) (2.8s)
+  ✓   6 tests/portfolio.spec.js:34:1 › all project previews load in the original card proportions across desktop, tablet and mobile (4.0s)
+  ✓   7 tests/poster-inquiry.spec.js:14:1 › all six uploaded posters show intact originals in the preview dialog (5.5s)
+  ✓   8 tests/poster-inquiry.spec.js:19:1 › poster previews keep uncropped proportions and no overflow on mobile, tablet and desktop (6.4s)
+  ✓   9 tests/poster-inquiry.spec.js:23:1 › exact consent sentence controls whether Submit Inquiry exists (1.1s)
+  ✓  10 tests/poster-inquiry.spec.js:26:1 › WhatsApp opens only after confirmed save with a manual-send explanation and blocked-popup retry (1.8s)
+  ✓  11 tests/poster-inquiry.spec.js:33:79 › storage failure retains customer details and never opens WhatsApp (1.3s)
+  ✓  12 tests/poster-inquiry.spec.js:33:79 › unconfirmed success retains customer details and never opens WhatsApp (1.3s)
+  ✓  13 tests/poster-inquiry.spec.js:33:79 › network failure retains customer details and never opens WhatsApp (1.4s)
+  ✓  14 tests/thambi-sorry.spec.js:6:1 › Thambi Sorry appears once in All and Creative Designs, never Websites, with all other filters intact (3.0s)
+  ✓  15 tests/thambi-sorry.spec.js:13:1 › both project actions open the exact Thambi Sorry URL in a new tab without an opener (1.8s)
+  ✓  16 tests/thambi-sorry.spec.js:23:1 › new screenshot card preserves dimensions and responsive layout on desktop, tablet and mobile (2.4s)
+
+  16 passed (44.9s)

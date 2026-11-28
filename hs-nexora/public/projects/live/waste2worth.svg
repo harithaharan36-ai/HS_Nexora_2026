@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1014" viewBox="0 0 1440 1014" role="img" aria-labelledby="title desc">
+<title id="title">Waste2Worth — illustrated project preview</title><desc id="desc">An original environmental-action illustration, not a screenshot. Community recycling and a cleaner, greener city.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071e1b"/><stop offset="1" stop-color="#123a2d"/></linearGradient><radialGradient id="halo"><stop stop-color="#b2f295" stop-opacity=".18"/><stop offset="1" stop-color="#b2f295" stop-opacity="0"/></radialGradient><linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#d3f4a7"/><stop offset="1" stop-color="#4cc993"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0v64" fill="none" stroke="#c3ebbd" stroke-opacity=".035"/></pattern></defs>
+<path fill="url(#bg)" d="M0 0h1440v1014H0z"/><path fill="url(#grid)" d="M0 0h1440v1014H0z"/>
+<circle cx="1020" cy="445" r="490" fill="url(#halo)"/>
+<g font-family="Arial, sans-serif"><g transform="translate(70 65)"><rect width="38" height="38" rx="12" fill="#bbed99"/><path d="M10 27c-2-16 7-20 20-20 0 13-4 23-20 20Zm1 0L25 13" stroke="#164d39" stroke-width="2" fill="none"/><text x="53" y="29" fill="#f1f7ea" font-size="29" font-weight="700">Waste2Worth<tspan fill="#bbdf91">.</tspan></text></g>
+<text x="70" y="188" fill="#a9c6ad" font-size="16" letter-spacing="4">ILLUSTRATED PROJECT PREVIEW</text>
+<rect x="70" y="261" width="318" height="44" rx="22" fill="#d7f4a7" fill-opacity=".08" stroke="#a9d590" stroke-opacity=".2"/><circle cx="92" cy="283" r="5" fill="#bbe38f"/><text x="109" y="289" fill="#c8e9b2" font-size="16">COMMUNITY · CLIMATE · CHANGE</text>
+<text x="65" y="409" fill="#f3f6e8" font-size="94" font-weight="700" letter-spacing="-4">See waste.</text><text x="65" y="511" fill="#f3f6e8" font-size="94" font-weight="700" letter-spacing="-4">Create worth.</text><text x="70" y="589" fill="#a6c5b4" font-size="23">Report it. Take action. Clean together.</text>
+<path d="M70 636h355" stroke="#a1c591" stroke-opacity=".2"/>
+<text x="70" y="681" fill="#d7e9cf" font-size="17">Environmental action, powered by community.</text>
+<g transform="translate(1040 430)">
+<circle r="223" fill="none" stroke="#93bd83" stroke-opacity=".12"/><circle r="178" fill="none" stroke="#a8cf8f" stroke-opacity=".22" stroke-dasharray="4 13"/><circle r="139" fill="#b8dd9c" fill-opacity=".035" stroke="#93bd83" stroke-opacity=".2"/>
+<g fill="none" stroke="url(#leaf)" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"><path d="m-77-39 41-70c13-23 44-22 57 1l28 48M22-63l31 8 8-32"/><path d="m76-37 39 68c14 23-3 50-28 50H32m24 22L31 79l25-24"/><path d="M-7 81h-81c-27 0-42-28-29-50l29-49m-31 12 32-11 9 34"/></g>
+<g fill="url(#leaf)"><path d="M164-169c-3-36 15-53 54-58 1 39-16 61-54 58Z"/><path d="M-175 145c-32 1-50 15-53 49 36 1 54-15 53-49Z"/></g>
+</g>
+<path d="M0 871c213-49 329 75 529 20s328-55 522-5 292 19 389-19v147H0Z" fill="#1b4836"/><path d="M0 917c213-49 329 49 529-6s328-47 522 3 292 17 389-21v121H0Z" fill="#24533b"/>
+<g transform="translate(870 803)" fill="#80a27a" fill-opacity=".36"><path d="M0 80V7h48v73zm60 0V-22h51V80zm66 0V24h63v56zm80 0V-2h45v82z"/></g>
+<text x="70" y="949" fill="#bed0a8" font-size="15" letter-spacing="3">WEBSITES / ENVIRONMENTAL ACTION</text>
+</g></svg>

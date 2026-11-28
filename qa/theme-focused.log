@@ -1,0 +1,12 @@
+
+Running 7 tests using 1 worker
+
+  ✓  1 tests/theme.spec.js:6:1 › dark default, adjacent on-off switch, keyboard operation and persistence across routes (2.9s)
+  ✓  2 tests/theme.spec.js:10:1 › switching keeps entered demo details, consent, portfolio selection and the same hero node (1.8s)
+  ✓  3 tests/theme.spec.js:14:1 › order answers, visible website fields, selected colors and custom preview styles survive both themes (1.9s)
+  ✓  4 tests/theme.spec.js:17:1 › light and dark navigation fit phone, tablet and desktop; mobile menu still works (6.2s)
+  ✓  5 tests/theme.spec.js:21:1 › switch works when browser storage is blocked and changes do not trigger API requests (1.3s)
+  ✓  6 tests/theme.spec.js:24:1 › light theme home, order and admin have no detected WCAG A/AA violations (4.1s)
+  ✓  7 tests/theme.spec.js:27:1 › saved choice synchronizes to another open browser tab (1.8s)
+
+  7 passed (21.0s)

@@ -1,0 +1,1462 @@
+{
+  "HS-Nexora-Website.zip": {
+    "bytes": 9407039,
+    "sha256": "6aef07049744cb5e0b9d317b8314294320490dc6627737e2f1ad2c5067e4cccf"
+  },
+  "HS-Nexora-Posters-Verified.png": {
+    "bytes": 472253,
+    "sha256": "c28920787578842c48ed88c6afce11619e7101a7278311385e36086b26212d24"
+  },
+  "portfolio-config-backup.js": {
+    "bytes": 719,
+    "sha256": "d7f65e5eeaa683be382f6ce3246d79833eff2c15fa9e5a9c152d3d5743589651"
+  },
+  "HS-Nexora-Vercel-Fixed.zip": {
+    "bytes": 46264356,
+    "sha256": "549c46c239f594a88b09d52341b9f0a78952067a16d1858578cfac576a42623c"
+  },
+  "HS-Nexora-Full-Website.html": {
+    "bytes": 27152110,
+    "sha256": "773806c7633c94c562de8eccbc2993afdee7f2af2074be417bb76627dee4c3cb"
+  },
+  ".sudo_as_admin_successful": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "HS-Nexora-Integrated-Website.zip": {
+    "bytes": 46264356,
+    "sha256": "549c46c239f594a88b09d52341b9f0a78952067a16d1858578cfac576a42623c"
+  },
+  "download_order_fonts.py": {
+    "bytes": 1247,
+    "sha256": "5780ccea8660d8d6e1aa47a5ca4e5636ef9d969c84439e0ab903737cd64cbfac"
+  },
+  "uploads/image-4.png": {
+    "bytes": 76989,
+    "sha256": "d08259ddf4e1bdb0da6b45beb6b1b2e41b878104cff7a9f8b3d283a2589ea938"
+  },
+  "uploads/create-a-poster-for-burgershop.png": {
+    "bytes": 1967176,
+    "sha256": "49d17b08a0e861d67388e62b4ad80748a6013e524a68847cdd83dbc4ecfd295e"
+  },
+  "uploads/HS Nexora_ Metallic Tech Emblem.png": {
+    "bytes": 1427893,
+    "sha256": "e565256d56ffd2008cae26b3f8e29cf2dc3d7e8e6cf9c6d4eec7fd991f5bbde9"
+  },
+  "uploads/Screenshot 2026-11-27 223830.png": {
+    "bytes": 25795,
+    "sha256": "287a5112e22225e61b701de6092f865c8375265f9814c32d64cb9ad30f9d97c4"
+  },
+  "uploads/Screenshot 2026-11-27 223113.png": {
+    "bytes": 42164,
+    "sha256": "58a36d522483ac17477136493ac9f929dcf73af2b38d0d492d90ccb4cf29dca6"
+  },
+  "uploads/create-logo-for-jh.png": {
+    "bytes": 580696,
+    "sha256": "2166fb7ef112643b524a5aeaaf662326cc302d7d4ecd4730320f91be9ed61737"
+  },
+  "uploads/Screenshot 2026-11-27 223315.png": {
+    "bytes": 33239,
+    "sha256": "889e75358fce7fcb72d400288fbecc0dea32bc7b823ead6d8e507aea568b6762"
+  },
+  "uploads/image-1.png": {
+    "bytes": 2262805,
+    "sha256": "19123e82f8089f3f8f982a6d3d0a528b1c4ac63d306f1d554aff9118199b7425"
+  },
+  "uploads/image-3.png": {
+    "bytes": 247888,
+    "sha256": "5ee751d380188c051130a2366c0f37c9b0b5aa51b467996d9b2b00869f721040"
+  },
+  "uploads/create-a-poster-for-coffee-shop.png": {
+    "bytes": 2208197,
+    "sha256": "49c2141e9b8d20a4740d3542eb00a279926eff9036cf4102b91202cde95f624c"
+  },
+  "uploads/image-6.png": {
+    "bytes": 174669,
+    "sha256": "0de6982c3223d06db56c2aab08d2db7160766e5ab6568bc2acc79a0dcabd6dfe"
+  },
+  "uploads/Screenshot 2026-11-27 223516.png": {
+    "bytes": 10131,
+    "sha256": "01c7a7fcac8c162973fb19951378869bb1fc342c8e456f3ebf8756b1b712bdfc"
+  },
+  "uploads/image-5.png": {
+    "bytes": 61706,
+    "sha256": "8aa99aee984d97676afa301cb9545f06ba1a1806cf1a09743f35fb21006f793b"
+  },
+  "uploads/image-2.png": {
+    "bytes": 15540,
+    "sha256": "3b7ceda5525fcce5a54cb7b497ceda11c00c9434b73b8bc37d952d96edc2136e"
+  },
+  "uploads/To (7).png": {
+    "bytes": 2778803,
+    "sha256": "829d523820e7146289c0b431aa9e921317a6c237112f71e690e545053f989e6d"
+  },
+  "uploads/create-it-for-coffee-shop.png": {
+    "bytes": 929072,
+    "sha256": "c43fe0cccb3204b5c7341216bf8286ab1e85ec80a0d0e6d2bdada88f11060f2d"
+  },
+  "uploads/create-a-poster-for-food-shop-completely-unique-an.png": {
+    "bytes": 2833361,
+    "sha256": "36057d09fc2eb9134c89f2ff96fd4e9dcb9fbec1c68a9e5753b717826c02408e"
+  },
+  "uploads/make-it-more-inovative-design.png": {
+    "bytes": 1611456,
+    "sha256": "79185a70765db7fc218c0a8b9c06d6b40c83fddf10df0ddc3f032ae13c849c56"
+  },
+  "uploads/d29b8a1c-47b1-4e74-ad69-087cee928e21.png": {
+    "bytes": 2105760,
+    "sha256": "f47e5bc1924185f94d1cbe6c5261488a4feac97f7970797896a48bb1244d45ca"
+  },
+  "uploads/f8294ae9-ff35-476b-8bc6-59d1e84265e5.png": {
+    "bytes": 457825,
+    "sha256": "8263465d5642cb3775d748bbbdbac89bb5f6e586a3708dd15dac63377d207417"
+  },
+  "uploads/IEEE Student Branch.jpg": {
+    "bytes": 317422,
+    "sha256": "15eacbbf80a628f0a1a596380cc399716dcbaef51d643d5ae63d553d6c0aa9fe"
+  },
+  "uploads/IEEE.png": {
+    "bytes": 871388,
+    "sha256": "16cb4e25478d94faa76efc16b78089738b537c18911f67303b4de78e8ccad418"
+  },
+  "hs-nexora/package.json": {
+    "bytes": 1101,
+    "sha256": "7c374849416445cf7143d727656e2fdfb88819d38018580bf169c8a560eaedaf"
+  },
+  "hs-nexora/PORTFOLIO-UPDATE.md": {
+    "bytes": 4952,
+    "sha256": "8730b400d0fe4b6e65c8ff948c591805722f4827b2e73ad99ea51a76182ee602"
+  },
+  "hs-nexora/HERO-ANIMATION.md": {
+    "bytes": 3436,
+    "sha256": "d5227eda443aff531a283b6e11d8ef53c85aeb15a854d7d999e7811204db77e1"
+  },
+  "hs-nexora/VERCEL-DEPLOYMENT-FIX.md": {
+    "bytes": 12689,
+    "sha256": "c0b751a20e7734e43ae57ef5249131a73eda6b5345890e91e67f075c69403858"
+  },
+  "hs-nexora/.dockerignore": {
+    "bytes": 70,
+    "sha256": "2a5f9c4a1f55e0398f3bf7bfdc1c5e91617269dd941fb14016d72da0f574529d"
+  },
+  "hs-nexora/vercel.json": {
+    "bytes": 817,
+    "sha256": "c394e679d6520b5ba5542db3491f5a4f665fcb4d89cb4cd2036690f6fffd580a"
+  },
+  "hs-nexora/index.html": {
+    "bytes": 927,
+    "sha256": "0b1aae51464e2700048ddb53e4366c8e376021e3b02b457227b1d77718b3d627"
+  },
+  "hs-nexora/README.md": {
+    "bytes": 24105,
+    "sha256": "0f53822f2f807adb458606db1ed8dd498379ccc0c94eef2ad0be12321c77c66a"
+  },
+  "hs-nexora/LOGO-PHOTOS-REMOVED.md": {
+    "bytes": 871,
+    "sha256": "88e07a030e3abc2f2199c7d5541e3310ed5d4916cb64a700cbfa28cedc272bb7"
+  },
+  "hs-nexora/.gitignore": {
+    "bytes": 106,
+    "sha256": "2a93a33003299ae3da3f50b1a84ac5b978ac939d12a204b0dc0468223d53e02d"
+  },
+  "hs-nexora/FOOD-POSTERS-UPDATE.md": {
+    "bytes": 1373,
+    "sha256": "0979f6db97234db0a056a8e10e82ff16847f8a8f2f6710152569715c0eecc865"
+  },
+  "hs-nexora/package-lock.json": {
+    "bytes": 102450,
+    "sha256": "01381ad11a5f80c528da2bd10c9f36f4f01122fe39f7b60ceaa3139e70a896f8"
+  },
+  "hs-nexora/POSTER-INQUIRY-UPDATE.md": {
+    "bytes": 4868,
+    "sha256": "00c332a05b2317dee79d596ba7356ba553f497183e40f586457c770e70186322"
+  },
+  "hs-nexora/Dockerfile": {
+    "bytes": 393,
+    "sha256": "ac9e3634fc545a6c0b41c1e7d4481382b4fde877cc57416161a404f89c2a7b68"
+  },
+  "hs-nexora/.node-version": {
+    "bytes": 3,
+    "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+  },
+  "hs-nexora/NEW-LOGOS-UPDATE.md": {
+    "bytes": 1284,
+    "sha256": "9e07d3d27c1823bf1086d6a931bdb8f4d51a022635d53219bdb2835e426ae268"
+  },
+  "hs-nexora/BLANK-FORM-UPDATE.md": {
+    "bytes": 4747,
+    "sha256": "d2afb8a788457cb75ee29cc946934a96585cb82feee2838e9333f4cc39164b49"
+  },
+  "hs-nexora/THAMBI-SORRY-UPDATE.md": {
+    "bytes": 3119,
+    "sha256": "48e29be45401494b57703eeda9f335bb45f11d9634bb9774dcb7fe1454cceec6"
+  },
+  "hs-nexora/compose.yaml": {
+    "bytes": 164,
+    "sha256": "44532bb0496756cdc7314fd2f1ee603e76bb02c2442e5638f48e54074af7f8fd"
+  },
+  "hs-nexora/.env": {
+    "bytes": 535,
+    "sha256": "ee5b24282ad2c3793e29ed88478b9da56113715017652bf0443c79a8b3b27f29"
+  },
+  "hs-nexora/.env.example": {
+    "bytes": 468,
+    "sha256": "e316a3d02acc6ed3e2513b6b429e2ecdae45c161883fb83318dd87f5da2c0cc1"
+  },
+  "hs-nexora/.vercelignore": {
+    "bytes": 124,
+    "sha256": "ba7de2e3ee55ed6327bac9094eb5ad89345aa5ba5842e13bb52dc1addb5806e2"
+  },
+  "hs-nexora/SOCIAL-ICONS-LICENSE.txt": {
+    "bytes": 1093,
+    "sha256": "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969"
+  },
+  "hs-nexora/FREE-DEMO-FORM-UPDATE.md": {
+    "bytes": 5619,
+    "sha256": "8cb4315a4d45beb418b0c4bbc805380e0454fc442adb28d9c525a91a8a1f9b04"
+  },
+  "hs-nexora/AI-VIDEO-SOCIAL-UPDATE.md": {
+    "bytes": 4556,
+    "sha256": "8402af15522ac8c6e6f32b14e4bbdb7d83548ec6368983d24c268baba6c8ebff"
+  },
+  "hs-nexora/VERIFICATION.md": {
+    "bytes": 13661,
+    "sha256": "a3501e56a877ca676d6e2f8cf0a87d9eeff98c14dcb82adbdc38b76938910cc4"
+  },
+  "hs-nexora/CREATIVE-AI-CONTROLS-UPDATE.md": {
+    "bytes": 1631,
+    "sha256": "6b2dbed3feab27c19d1520f7078b4d25f2378a469c8dbb36f9d9175886e8cba7"
+  },
+  "hs-nexora/.nvmrc": {
+    "bytes": 3,
+    "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+  },
+  "hs-nexora/playwright.config.js": {
+    "bytes": 314,
+    "sha256": "53b1ccae1bfac21416aa0fcb568da8f7de3439c0ff6370103b9c5f142d7b9142"
+  },
+  "hs-nexora/vite.config.js": {
+    "bytes": 399,
+    "sha256": "c639c0ba61f8aae71b525a8824426932e42a03c0b2335023b4110f623ef33d18"
+  },
+  "hs-nexora/LOGO-IMAGES-UPDATE.md": {
+    "bytes": 1802,
+    "sha256": "ae7f34131887081dad37ffff5d0508400a70b143ece7cd7554c2a272412779f9"
+  },
+  "hs-nexora/supabase/002_inquiries_serverless.sql": {
+    "bytes": 1628,
+    "sha256": "3fc57d40b6337af93b0b5c50162bb280e0e00412356ed7a4e5a5c706d3e7f2ad"
+  },
+  "hs-nexora/supabase/001_orders.sql": {
+    "bytes": 4893,
+    "sha256": "986a48c1801cdc9b856a846b4b11a2602f28d76e49f15941df41656a875df83c"
+  },
+  "hs-nexora/public/fonts/manrope-700.ttf": {
+    "bytes": 96188,
+    "sha256": "ea1f264039fed13fd36e6d6f49fcae4fe7007def02cf2972b5c7f6d6f1349d06"
+  },
+  "hs-nexora/public/fonts/manrope-400.ttf": {
+    "bytes": 96200,
+    "sha256": "ed335894f8d954263675f7e457bf657374d8b7be629be4dc43aef97c309ad3ae"
+  },
+  "hs-nexora/public/fonts/manrope-800.ttf": {
+    "bytes": 96816,
+    "sha256": "a8291b05b2732801abdbbb6d06866c57431c3b990638462423e692151b5e0895"
+  },
+  "hs-nexora/public/fonts/manrope-600.ttf": {
+    "bytes": 96348,
+    "sha256": "68ed4be49ec7d32f07b42f9232dc01ca1df7a77be1d9b0731aac74db58235f34"
+  },
+  "hs-nexora/public/fonts/OFL.txt": {
+    "bytes": 4387,
+    "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+  },
+  "hs-nexora/public/fonts/manrope-500.ttf": {
+    "bytes": 96300,
+    "sha256": "437dc9f921739a6893128fa4dfc299424951148475815a9a213a46457878c42b"
+  },
+  "hs-nexora/public/fonts/order/pacifico.ttf": {
+    "bytes": 251232,
+    "sha256": "0adbdce4f5422e632945cc29001dc19f0bbda1336626ca7ea9c921d49bcc0bf4"
+  },
+  "hs-nexora/public/fonts/order/poppins-LICENSE.txt": {
+    "bytes": 4385,
+    "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+  },
+  "hs-nexora/public/fonts/order/dancingscript-LICENSE.txt": {
+    "bytes": 4443,
+    "sha256": "6f090277c00af96651ce6dbcc38ff1591047a3bffef486e80b6a32e8276a8201"
+  },
+  "hs-nexora/public/fonts/order/inter.ttf": {
+    "bytes": 324820,
+    "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba"
+  },
+  "hs-nexora/public/fonts/order/spacegrotesk-LICENSE.txt": {
+    "bytes": 4495,
+    "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+  },
+  "hs-nexora/public/fonts/order/cinzel.ttf": {
+    "bytes": 45884,
+    "sha256": "a0242f6698ae0d3220a29986a09274f9d1eddb4a24da4e50faf387fd1804eb7b"
+  },
+  "hs-nexora/public/fonts/order/nunito.ttf": {
+    "bytes": 125528,
+    "sha256": "9ecbdba35fa74f10a1a916c31649b802a12deb9e66c7b1fe4650afcfd4d16971"
+  },
+  "hs-nexora/public/fonts/order/inter-LICENSE.txt": {
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  "hs-nexora/public/fonts/order/playfairdisplay-LICENSE.txt": {
+    "bytes": 4449,
+    "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+  },
+  "hs-nexora/public/fonts/order/opensans-LICENSE.txt": {
+    "bytes": 4389,
+    "sha256": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602"
+  },
+  "hs-nexora/public/fonts/order/pacifico-LICENSE.txt": {
+    "bytes": 4389,
+    "sha256": "a47e5daeda73568969395c656823102678f2eefb0d7d7ecb47aac4cc17e42204"
+  },
+  "hs-nexora/public/fonts/order/quicksand-LICENSE.txt": {
+    "bytes": 4445,
+    "sha256": "14d28541780d90f6577bb7abcc6f005bf6969614294e75c82abb8758a696ad46"
+  },
+  "hs-nexora/public/fonts/order/greatvibes-LICENSE.txt": {
+    "bytes": 4399,
+    "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49"
+  },
+  "hs-nexora/public/fonts/order/cormorantgaramond-LICENSE.txt": {
+    "bytes": 4387,
+    "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+  },
+  "hs-nexora/public/fonts/order/cinzel-LICENSE.txt": {
+    "bytes": 4383,
+    "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+  },
+  "hs-nexora/public/fonts/order/greatvibes.ttf": {
+    "bytes": 362736,
+    "sha256": "9d76b8c67f5289c310114c935c5c3831fc3c25bc2bb888a28210c1659d701b9e"
+  },
+  "hs-nexora/public/fonts/order/cormorantgaramond.ttf": {
+    "bytes": 290236,
+    "sha256": "6d37a86241a25d63f8fe6018b4c083449886b7165c1acb15edd0f574f690ecf7"
+  },
+  "hs-nexora/public/fonts/order/quicksand.ttf": {
+    "bytes": 73224,
+    "sha256": "0977c1d9781e03adfc1b120b3b60b6c4db776b5261e801ec881549cd17894351"
+  },
+  "hs-nexora/public/fonts/order/dmsans.ttf": {
+    "bytes": 48280,
+    "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+  },
+  "hs-nexora/public/fonts/order/poppins.ttf": {
+    "bytes": 154628,
+    "sha256": "cdedb1729acac414ed01744a11da7badb86adf13108e7bd3fa161b9323f7fe54"
+  },
+  "hs-nexora/public/fonts/order/merriweather-LICENSE.txt": {
+    "bytes": 4438,
+    "sha256": "715bd349bfa6116f99e351e1548321dcfa25b91df65502d22ca8d624557697d2"
+  },
+  "hs-nexora/public/fonts/order/merriweather.ttf": {
+    "bytes": 585976,
+    "sha256": "e029d3b71e5bae3877c73f4f2b15af28db16593d49b0aed2a328d37ff7075846"
+  },
+  "hs-nexora/public/fonts/order/opensans.ttf": {
+    "bytes": 122116,
+    "sha256": "47ed1cfaa7ffca04a04ab850b2938fd52c09d1b44cfa3e2980878e166b0cbd87"
+  },
+  "hs-nexora/public/fonts/order/lato.ttf": {
+    "bytes": 72312,
+    "sha256": "f43f1c7780d69792278f04b136c934a0298fc66f2e974bac13dd2e53adc52bde"
+  },
+  "hs-nexora/public/fonts/order/montserrat.ttf": {
+    "bytes": 180068,
+    "sha256": "84f3d3275dfb159dd311c61828fd754a82ec31c377120518e2cd3e7d34394e96"
+  },
+  "hs-nexora/public/fonts/order/montserrat-LICENSE.txt": {
+    "bytes": 4400,
+    "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+  },
+  "hs-nexora/public/fonts/order/dancingscript.ttf": {
+    "bytes": 76340,
+    "sha256": "cbf45d12702db573b174863d83fc137f29ac270240f289aa41942b36032d5201"
+  },
+  "hs-nexora/public/fonts/order/fredoka.ttf": {
+    "bytes": 48856,
+    "sha256": "7fe52d17e4c5c80ec74c9b26cb635d593e72cfc30cc189dab7a0babece57e153"
+  },
+  "hs-nexora/public/fonts/order/dmsans-LICENSE.txt": {
+    "bytes": 4482,
+    "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+  },
+  "hs-nexora/public/fonts/order/spacegrotesk.ttf": {
+    "bytes": 69360,
+    "sha256": "ec926d5065eaca49a48f96e312bbae0bbc5733c24215cf5dfabbdccee926fef7"
+  },
+  "hs-nexora/public/fonts/order/raleway.ttf": {
+    "bytes": 138808,
+    "sha256": "943300b002516feaf028c27aceaa2f473f2e1c0229ed913652a406d43277d9ba"
+  },
+  "hs-nexora/public/fonts/order/caveat-LICENSE.txt": {
+    "bytes": 4385,
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
+  },
+  "hs-nexora/public/fonts/order/caveat.ttf": {
+    "bytes": 251024,
+    "sha256": "012f33f9814bf9614973983335c3a375fe267c094e7c09a02a276cd1dcd4180a"
+  },
+  "hs-nexora/public/fonts/order/raleway-LICENSE.txt": {
+    "bytes": 4497,
+    "sha256": "7e946cf1171784d1015279e7dc35f827957a6b5d1f1f659ae0c98e5f5e37ed9b"
+  },
+  "hs-nexora/public/fonts/order/fredoka-LICENSE.txt": {
+    "bytes": 4388,
+    "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+  },
+  "hs-nexora/public/fonts/order/playfairdisplay.ttf": {
+    "bytes": 123240,
+    "sha256": "1609a54fa3ad1abc8d0037132f73700333241ea0b65672079998e352f151dea7"
+  },
+  "hs-nexora/public/fonts/order/lato-LICENSE.txt": {
+    "bytes": 4407,
+    "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+  },
+  "hs-nexora/public/fonts/order/nunito-LICENSE.txt": {
+    "bytes": 4385,
+    "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+  },
+  "hs-nexora/public/services/ai-video-generation.png": {
+    "bytes": 1254719,
+    "sha256": "d55cbb8f497f90444eb650b918adb1a638923ca97e5145768dcb8fa2dc7f6608"
+  },
+  "hs-nexora/public/services/ai-video-generation.webp": {
+    "bytes": 31976,
+    "sha256": "89595b41a6b3780f902bd217ba8cbed5b5ff5b5f4b846a3bd6b4dddaca4b41f1"
+  },
+  "hs-nexora/public/brand/favicon.png": {
+    "bytes": 11124,
+    "sha256": "7afbf1423c35071fb5ba857503f1b055358d2bb08eb0cfa32f97477f9232a762"
+  },
+  "hs-nexora/public/brand/emblem.webp": {
+    "bytes": 46690,
+    "sha256": "05b9042f897d34ef889023d506a98a4376c87240872bebb496a087334faf0537"
+  },
+  "hs-nexora/public/brand/lockup.webp": {
+    "bytes": 77252,
+    "sha256": "5925569ffa06ac0edb60a1f4c22bdffdb367d953c387ac305dbeff4157b277d8"
+  },
+  "hs-nexora/public/brand/original-logo.png": {
+    "bytes": 1427893,
+    "sha256": "e565256d56ffd2008cae26b3f8e29cf2dc3d7e8e6cf9c6d4eec7fd991f5bbde9"
+  },
+  "hs-nexora/public/projects/floral-art.png": {
+    "bytes": 1750465,
+    "sha256": "6ba0f2b41c8a3b8f4cc96fd1d0a0c6ecdc8c50970bcbb3c405497ed19a75bd83"
+  },
+  "hs-nexora/public/projects/floral-art.webp": {
+    "bytes": 87506,
+    "sha256": "3d43b19d7c8b640dde70016bef6470bef19f311c10eb0dcef98d8f3001e13e3e"
+  },
+  "hs-nexora/public/projects/logos/jh-logo.png": {
+    "bytes": 580696,
+    "sha256": "2166fb7ef112643b524a5aeaaf662326cc302d7d4ecd4730320f91be9ed61737"
+  },
+  "hs-nexora/public/projects/logos/harisuba-burger-logo.png": {
+    "bytes": 1611456,
+    "sha256": "79185a70765db7fc218c0a8b9c06d6b40c83fddf10df0ddc3f032ae13c849c56"
+  },
+  "hs-nexora/public/projects/logos/harisuba-burger-logo-thumb.webp": {
+    "bytes": 44696,
+    "sha256": "d58b928c9cba0d1e3a35554e1287db3e851220b53a0b1d181ddb8d7dd6b2e917"
+  },
+  "hs-nexora/public/projects/logos/jh-logo-thumb.webp": {
+    "bytes": 14814,
+    "sha256": "5ccfb2899f259ca2e8f954bb35fe724a652e4783a40e32ff15023f4cc61fbb42"
+  },
+  "hs-nexora/public/projects/logos/hs-coffee-logo.png": {
+    "bytes": 929072,
+    "sha256": "c43fe0cccb3204b5c7341216bf8286ab1e85ec80a0d0e6d2bdada88f11060f2d"
+  },
+  "hs-nexora/public/projects/logos/hari-suba-logo.png": {
+    "bytes": 457825,
+    "sha256": "8263465d5642cb3775d748bbbdbac89bb5f6e586a3708dd15dac63377d207417"
+  },
+  "hs-nexora/public/projects/logos/hari-suba-logo-thumb.webp": {
+    "bytes": 7992,
+    "sha256": "a562ec82db09638ff6cf3ba71dbb74f75c342b0c0380f2376a7484c4e97f39fc"
+  },
+  "hs-nexora/public/projects/logos/hs-coffee-logo-thumb.webp": {
+    "bytes": 22898,
+    "sha256": "30b66f658fd9a37c66673530b0eea66e726c8ae644e4c4c56e3691f4e86bd131"
+  },
+  "hs-nexora/public/projects/live/ai-web-project.webp": {
+    "bytes": 75426,
+    "sha256": "685cede4ce4c6e85f45ed1de7002c3bdd70748ca4d4eec3082a6b9c5c0d381da"
+  },
+  "hs-nexora/public/projects/live/positive-vibe.webp": {
+    "bytes": 18818,
+    "sha256": "f746e7bd12818101155dbc1aec6e21de856dd7296014b3afac91682ce47711f0"
+  },
+  "hs-nexora/public/projects/live/hs-web-studio.webp": {
+    "bytes": 73142,
+    "sha256": "c710c78f3c32f8c30fb7b34f9c275623f918feaa9370bdf356d8b9927f4c4da8"
+  },
+  "hs-nexora/public/projects/live/thambi-sorry.webp": {
+    "bytes": 43050,
+    "sha256": "ac48c2f46929553d887ccdb7885458176e597d18d2ae5e7b97d7f37fb7049714"
+  },
+  "hs-nexora/public/projects/live/waste2worth.svg": {
+    "bytes": 3404,
+    "sha256": "9df14a6cd8a5f66ff946835305141ca56d77a0f9d44d7c5bbb7a7f542a4f5698"
+  },
+  "hs-nexora/public/projects/posters/electro-enigma.jpg": {
+    "bytes": 317422,
+    "sha256": "15eacbbf80a628f0a1a596380cc399716dcbaef51d643d5ae63d553d6c0aa9fe"
+  },
+  "hs-nexora/public/projects/posters/electro-enigma-thumb.webp": {
+    "bytes": 109266,
+    "sha256": "840296f85936ed363bb5315fb12dc29a0764dd9090b1ac8fd045e18a992b63a4"
+  },
+  "hs-nexora/public/projects/posters/coffee-shop-thumb.webp": {
+    "bytes": 107402,
+    "sha256": "37d8a3c1cd3758a60d2d2daa88b6584812c4c1c5abeef016031e6edbb5921e21"
+  },
+  "hs-nexora/public/projects/posters/food-shop.png": {
+    "bytes": 2833361,
+    "sha256": "36057d09fc2eb9134c89f2ff96fd4e9dcb9fbec1c68a9e5753b717826c02408e"
+  },
+  "hs-nexora/public/projects/posters/food-shop-thumb.webp": {
+    "bytes": 116620,
+    "sha256": "d1e94eaab0e7f1100c642b327ceb077078ab43122521176ff90412279aa7b298"
+  },
+  "hs-nexora/public/projects/posters/ieee-inaugural-2026.png": {
+    "bytes": 871388,
+    "sha256": "16cb4e25478d94faa76efc16b78089738b537c18911f67303b4de78e8ccad418"
+  },
+  "hs-nexora/public/projects/posters/burger-shop.png": {
+    "bytes": 1967176,
+    "sha256": "49d17b08a0e861d67388e62b4ad80748a6013e524a68847cdd83dbc4ecfd295e"
+  },
+  "hs-nexora/public/projects/posters/prompt-to-prototype.png": {
+    "bytes": 2778803,
+    "sha256": "829d523820e7146289c0b431aa9e921317a6c237112f71e690e545053f989e6d"
+  },
+  "hs-nexora/public/projects/posters/burger-shop-thumb.webp": {
+    "bytes": 76542,
+    "sha256": "7cfcc685391550ad782105507ea7aa4b33c9b6ae9457cabda38e6dfc3ee8bbab"
+  },
+  "hs-nexora/public/projects/posters/ieee-inaugural-2026-thumb.webp": {
+    "bytes": 58614,
+    "sha256": "2c8f4f548f59bb7af2fa4056a176b89e8d41ffcb64056e6ca394dddbb2ade5c2"
+  },
+  "hs-nexora/public/projects/posters/prompt-to-prototype-thumb.webp": {
+    "bytes": 140358,
+    "sha256": "d9a00fc65a3a0533679167fb776410a46852ef5c8411529b16503a573c8b337c"
+  },
+  "hs-nexora/public/projects/posters/coffee-shop.png": {
+    "bytes": 2208197,
+    "sha256": "49c2141e9b8d20a4740d3542eb00a279926eff9036cf4102b91202cde95f624c"
+  },
+  "hs-nexora/scripts/export-legacy-inquiries.py": {
+    "bytes": 1111,
+    "sha256": "b3740f097b323b7e071ac13b77be9a1b0e562d7053895e28ebe1d465d801095b"
+  },
+  "hs-nexora/tests/live-order-check.mjs": {
+    "bytes": 12072,
+    "sha256": "48ff6e1beb235922e3a064cc3b52153d462eef5659e875e1aa51c7eb0130832f"
+  },
+  "hs-nexora/tests/portfolio.test.js": {
+    "bytes": 3491,
+    "sha256": "f31e5aed09ae0e14320667db1a66eddeb3ffb383fe0acdd63ea64382baacc8a4"
+  },
+  "hs-nexora/tests/site.spec.js": {
+    "bytes": 7957,
+    "sha256": "b8043bfedb058b1f529824a366ff5b79153aec61fadc47c6b89b49e0ac542bdf"
+  },
+  "hs-nexora/tests/poster-inquiry.spec.js": {
+    "bytes": 2459,
+    "sha256": "597883ec77053e61f2b9f80153435e4ec8007d40d95cb8dbc17015d3629ebefa"
+  },
+  "hs-nexora/tests/logo-physics.test.js": {
+    "bytes": 2855,
+    "sha256": "d4b4a95ba2804d1d248a11904d1d8ac81517fcd04f6c539252f92da0ecf0036b"
+  },
+  "hs-nexora/tests/demo-request.spec.js": {
+    "bytes": 8571,
+    "sha256": "6b95f3b261150ffff3f85cb75725e381686ca1b69a7e9810064d9b9d878c57f4"
+  },
+  "hs-nexora/tests/hero.spec.js": {
+    "bytes": 5446,
+    "sha256": "37940675328d50ab191219d0b71b39c312f895a1eea06207968429ef60adc25e"
+  },
+  "hs-nexora/tests/orders.test.js": {
+    "bytes": 15394,
+    "sha256": "1613971104775f68f23f00e522377067c65a32dd565f6c7bda0d5cd8e817e726"
+  },
+  "hs-nexora/tests/inquiry-whatsapp.test.js": {
+    "bytes": 4377,
+    "sha256": "6723ea9efc415e618ab3a0581d0042127b4e09726bcfe2d73a05ab7e267ab764"
+  },
+  "hs-nexora/tests/portfolio.spec.js": {
+    "bytes": 4659,
+    "sha256": "29b4dcea76a0ea6758dac7360a18b4012dcd0c5c67c6d13c5b74b080f098da18"
+  },
+  "hs-nexora/tests/vercel.test.js": {
+    "bytes": 6522,
+    "sha256": "6b63d7c518b87ebed69c63cb06ce0731486a6cdeb05c925b20f6ae0bcbc62220"
+  },
+  "hs-nexora/tests/order-fixture.js": {
+    "bytes": 1396,
+    "sha256": "1482a07cbb136fb334b75b5ccc441e756dd79f7967f4f188af243e5b247ea416"
+  },
+  "hs-nexora/tests/persistence-fixture.js": {
+    "bytes": 1219,
+    "sha256": "01cb5e28a9271e4891b99689e42f274456fe7f4aa63326dcc2ce2145d5a650ab"
+  },
+  "hs-nexora/tests/api.test.js": {
+    "bytes": 3640,
+    "sha256": "d147259f1b13e78fb35be98c7ee0f3ebea0daff71679b28badd38fef3b6ee083"
+  },
+  "hs-nexora/tests/cloud-fixture.js": {
+    "bytes": 1565,
+    "sha256": "2cbf176919269e2241b7b85d687c7d38e1056b71fe3304ad3d3cade463fba0b8"
+  },
+  "hs-nexora/tests/order-state.test.js": {
+    "bytes": 5818,
+    "sha256": "0b09fd8913b336e912c6430f3cfde3a7800e2130fa20770459ab651f76991860"
+  },
+  "hs-nexora/tests/order-blank.spec.js": {
+    "bytes": 6741,
+    "sha256": "b758936a0385717b1eecb21e86d5f330fab9778e5c6ece519665b3cd97cdc5d9"
+  },
+  "hs-nexora/tests/live-inquiry-check.mjs": {
+    "bytes": 3257,
+    "sha256": "02931482bfce629960f0b3971ce019347957700d525e2831f8c35706d96bdf53"
+  },
+  "hs-nexora/tests/order.spec.js": {
+    "bytes": 18837,
+    "sha256": "3ac5cdc27baaa53aa8bf6ee63d3d339aa4d93b712f7797a008902558150bedd3"
+  },
+  "hs-nexora/tests/logos.spec.js": {
+    "bytes": 3520,
+    "sha256": "f27a020f78c9ce7b4199b6bbd216fb3004ad343a19bd5ace271d281e4699e85b"
+  },
+  "hs-nexora/tests/ai-social.spec.js": {
+    "bytes": 7105,
+    "sha256": "750bdfc84d4f2d35b2c9ed7bf196c1b6020e34d4e837a0d7ab26f1cabe17db30"
+  },
+  "hs-nexora/tests/thambi-sorry.spec.js": {
+    "bytes": 4483,
+    "sha256": "f6aa75d4d1f31bc46205c15764088f7b16bc93d5bebd7e0b7e259d9b6c4c33a8"
+  },
+  "hs-nexora/tests/demo-request.test.js": {
+    "bytes": 3771,
+    "sha256": "08867cb599c8e57ee515ab9791a8b57c214510630de7398560ac9ddec1b9a085"
+  },
+  "hs-nexora/src/config.js": {
+    "bytes": 718,
+    "sha256": "0ad48a7849d93f804a61386fa5c9b6fd4a8f4ec2915370a8bc5d688dab96549f"
+  },
+  "hs-nexora/src/main.jsx": {
+    "bytes": 742,
+    "sha256": "0defda9c1bb5e480e3e7fddb88a3405c5668482c491f8f4997191c37de560bf7"
+  },
+  "hs-nexora/src/styles.css": {
+    "bytes": 81444,
+    "sha256": "c3cb1a0f074a20c49f0f558b7f97fd4e74c003e677f768c24d15f7dfb7a59134"
+  },
+  "hs-nexora/src/data.js": {
+    "bytes": 12962,
+    "sha256": "f3e1ee4a6b9286d3bf8fc05f4d4f0f9296ee671d122ecf56d03caccb12a9ddf1"
+  },
+  "hs-nexora/src/App.jsx": {
+    "bytes": 29258,
+    "sha256": "75fc0a653cf97bd97a33c5fbfb791605b544d8e2ef6e24983fbc870a78741e73"
+  },
+  "hs-nexora/src/admin/AdminPage.jsx": {
+    "bytes": 13761,
+    "sha256": "4fc701f6be94db38c3177e655e66b087d868976786daf81f2c6bf18ce9e49461"
+  },
+  "hs-nexora/src/order/ColourStudio.jsx": {
+    "bytes": 14125,
+    "sha256": "bea65f266ddd3ed76490af2ecffda04bb108ef7af78b65a98099e2ef8dff7ae3"
+  },
+  "hs-nexora/src/order/fonts.css": {
+    "bytes": 2394,
+    "sha256": "4590f8de3308120d2f4411602aa343ec88c99bb27010e3bb57858f77660542dd"
+  },
+  "hs-nexora/src/order/OrderSummary.jsx": {
+    "bytes": 3900,
+    "sha256": "187a81a9ba178ee916519e27db3b4aa836ce8e1c76831a1d2a7d46cf651fe69d"
+  },
+  "hs-nexora/src/order/OrderPage.jsx": {
+    "bytes": 25103,
+    "sha256": "5e7496f2e6b23061deae063a9c79e3b1fabada7105405489c3098e8d89d16d62"
+  },
+  "hs-nexora/src/order/OrderUI.jsx": {
+    "bytes": 6029,
+    "sha256": "c4258bca6b3daf99d16893794b97cffec1e232db723a2c05ceb46c084e38c724"
+  },
+  "hs-nexora/src/order/tailwind.css": {
+    "bytes": 147,
+    "sha256": "8c968a4167059b092e2296f7396b8a78e40fcd80c90850da48ca4f9d5a8bda25"
+  },
+  "hs-nexora/src/order/FontStudio.jsx": {
+    "bytes": 4304,
+    "sha256": "84bebc32ba9c864b2bfb5130c6a1062dc1a2d4d937e3d51ea7d5aef8cbaf3714"
+  },
+  "hs-nexora/src/order/order.css": {
+    "bytes": 77939,
+    "sha256": "34c8bfb41caa80ddd6b2b2e87b018dcc118c3b64098714443759776b47b16ffe"
+  },
+  "hs-nexora/src/order/upload-references.js": {
+    "bytes": 1611,
+    "sha256": "c39b54c37b170220ac1dc9d6ce205c9a9cfdc97ac947bd8762d30b7d5e6cf3f1"
+  },
+  "hs-nexora/src/components/SocialBrandIcon.jsx": {
+    "bytes": 2720,
+    "sha256": "fad40b9f724a9163fdd8eaeb7ecb303c5dc47502f950dc76f3459e8ae2a9b6d3"
+  },
+  "hs-nexora/src/components/ProjectCardContent.jsx": {
+    "bytes": 1952,
+    "sha256": "64630baa940a4125ed42201a233fc775b0abe7d118e091d5ac0c730c3db213fe"
+  },
+  "hs-nexora/src/components/ContactForm.jsx": {
+    "bytes": 5239,
+    "sha256": "ed566c25e1d995a074bf70d156f18d4203001d5ee62802dc6204555703e7be2a"
+  },
+  "hs-nexora/src/components/Modal.jsx": {
+    "bytes": 2118,
+    "sha256": "fb2b7aaedd3bbaf575333cc761b0df804b498e70f36174ad3765e1db83cf7dee"
+  },
+  "hs-nexora/src/components/HeroScene.jsx": {
+    "bytes": 8988,
+    "sha256": "04fa6b7e17c80e835701121d5b7646b35acb25a9115cffec50fa1479d43163a7"
+  },
+  "hs-nexora/src/components/ProjectArt.jsx": {
+    "bytes": 4027,
+    "sha256": "7b8b349c1e6f03151518fc83dde282bca7a25e48f98147e1ecb8b9b7f682a2ce"
+  },
+  "hs-nexora/src/animation/logoPhysics.js": {
+    "bytes": 4394,
+    "sha256": "8c1bc92a63790556af33db2c9ec3dc1783a0ebd02379f5c2d3d0687f80c3957a"
+  },
+  "hs-nexora/design-reference/homepage-reference.png": {
+    "bytes": 2262805,
+    "sha256": "19123e82f8089f3f8f982a6d3d0a528b1c4ac63d306f1d554aff9118199b7425"
+  },
+  "hs-nexora/server/check-supabase.js": {
+    "bytes": 3277,
+    "sha256": "7e863df7fe7abd894c2d6038fe4ffa2266ec22f32789bf78c32aad51468cab9c"
+  },
+  "hs-nexora/server/reference-tickets.js": {
+    "bytes": 1810,
+    "sha256": "2e7607f2f3d923a8b903ea8b32c2607cfa2af8aabc7dbaf9fea73a291a4465c5"
+  },
+  "hs-nexora/server/app.js": {
+    "bytes": 6211,
+    "sha256": "45c08bd3e3a989c8eac634e2bdf1c33719aefdce7bfb760ead1476cd069928cd"
+  },
+  "hs-nexora/server/orders.js": {
+    "bytes": 19890,
+    "sha256": "455a81a87e0e98b8d262da8e2ef256ca4a7da84c3e2831afe049bb37a149de57"
+  },
+  "hs-nexora/server/supabase-client.js": {
+    "bytes": 588,
+    "sha256": "44b3993af28758157b65642d77cbeeb0652b7c48d927c01e15e935031c4bf0a7"
+  },
+  "hs-nexora/server/index.js": {
+    "bytes": 1212,
+    "sha256": "ef655cd8d1fafa0412f328760ee2abda2fe4b6a83cb2904215962300b195e862"
+  },
+  "hs-nexora/server/migrate-inquiries.js": {
+    "bytes": 2440,
+    "sha256": "5d01080474a6a633973b8a5bcb233fdf0bb9fa929b29bc03fd94d4fe490988b8"
+  },
+  "hs-nexora/server/persistence.js": {
+    "bytes": 2612,
+    "sha256": "0db05e282169c25e4b413c6f5064b35cade345933382c063fb324a2004087b38"
+  },
+  "hs-nexora/server/export-inquiries.js": {
+    "bytes": 1483,
+    "sha256": "729e6f7069c76445e20e150ecd95600545f7be252a6e2aa738e5dcaaabf5dc26"
+  },
+  "hs-nexora/test-results/.last-run.json": {
+    "bytes": 45,
+    "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+  },
+  "hs-nexora/api/index.js": {
+    "bytes": 184,
+    "sha256": "22aae821934b3bd3fc41b0f2581a8032f5910637b75003c5528eff67c8b67b40"
+  },
+  "hs-nexora/data/inquiries.sqlite-wal": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hs-nexora/data/.gitkeep": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hs-nexora/data/inquiries.sqlite-shm": {
+    "bytes": 32768,
+    "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+  },
+  "hs-nexora/data/inquiries.sqlite": {
+    "bytes": 12288,
+    "sha256": "9e793be984dc4163987bdd5a6e6415c0293571d2388a2b2f199e5e1337bcb1e9"
+  },
+  "hs-nexora/shared/demo-request.js": {
+    "bytes": 2775,
+    "sha256": "26efe96305dc42f6c1f0a45a5289dd69e5f69d12296e79ab74d98fdd189ef9b9"
+  },
+  "hs-nexora/shared/order-validation.js": {
+    "bytes": 6067,
+    "sha256": "c2663da519c1af15eb89220d9f6535411d31a7df134220b81fd75e50434c83e8"
+  },
+  "hs-nexora/shared/order-options.js": {
+    "bytes": 2577,
+    "sha256": "4cfe5a1726ba58a7aba961800b15d3bf08c50c91249dee78b93bf12ce2534b03"
+  },
+  "hs-nexora/shared/whatsapp.js": {
+    "bytes": 3181,
+    "sha256": "553040020bce3529efd7e23aae6707cda9f1c6c958fa92aeb7f3cb309b0a6867"
+  },
+  "hs-nexora/shared/colours.js": {
+    "bytes": 12341,
+    "sha256": "c7d46f4d295a65266c169462b99e55a0c0ef5d743b80cbdae479cfd89d5c7a97"
+  },
+  "hs-nexora/shared/order-state.js": {
+    "bytes": 1101,
+    "sha256": "901111c9cb24b544c1bb6872b28f676f946ad3336b11c095a856f4a9aabb431c"
+  },
+  "hs-nexora/shared/inquiry-whatsapp.js": {
+    "bytes": 588,
+    "sha256": "5ed92e14e3441d82e45ed577c0dd8fecdf3a2051f9eb9a787c5735c43f1564e7"
+  },
+  "qa/remove-uiux-build.log": {
+    "bytes": 1569,
+    "sha256": "aee9009db5cca0be23908c39ec72af5de102c9cd21dbfa9087c4bb2e1f53217e"
+  },
+  "qa/food-posters-desktop.png": {
+    "bytes": 1014471,
+    "sha256": "8a564d36679d773db64442bebb5e9a685c49d7c0605a7dcb60810467e186663d"
+  },
+  "qa/poster-IEEE.png": {
+    "bytes": 96779,
+    "sha256": "df1a8fdb08578047d4edaf2efa63ac16b0c200625e939ef95172e54fe7380cff"
+  },
+  "qa/ai-social-node.log": {
+    "bytes": 14367,
+    "sha256": "505225743ec347cf10a45a567ceee5dac1882d7a36d9963f7e8ebfdcb9501a63"
+  },
+  "qa/desktop-top.png": {
+    "bytes": 546412,
+    "sha256": "2e73c21d3f9d28834661eff09b158263a04ef0e6b7bfd40da9af8732ce5685d1"
+  },
+  "qa/logo-image-hashes.json": {
+    "bytes": 348,
+    "sha256": "217f92ee16f24e0eb63c2cdf1800be6542374d60308ee72af20e31d832b0c6f6"
+  },
+  "qa/inquiries-pre-supabase-backup.sqlite": {
+    "bytes": 12288,
+    "sha256": "153f6b0ce2aacf2866a07f6704af07c9c87cde4a65535e91bf4cb2fb31993548"
+  },
+  "qa/poster-d29b8a1c-47b1-4e74-ad69-087cee928e21.png": {
+    "bytes": 145404,
+    "sha256": "00fef2b566b28c3db190d7d318634a2450dd328075139613712e3ca5d56e6029"
+  },
+  "qa/admin-login.png": {
+    "bytes": 220545,
+    "sha256": "b4cce50c08f9d164c99065cb9668eda41af51e780c53d4466c5df7a94d784868"
+  },
+  "qa/thambi-creative-mobile.png": {
+    "bytes": 70777,
+    "sha256": "d26d467c0141bd32e54035f74d0ad93db895ebeb0d692e53b31b277735edb1ca"
+  },
+  "qa/html-export-assets.json": {
+    "bytes": 2121,
+    "sha256": "91a63e49fb4331689d6411e397e73eff62fd8b43727dbe38e23cb875e380849b"
+  },
+  "qa/vercel-node22-ci.log": {
+    "bytes": 26,
+    "sha256": "67cb498679363055cf8502e66750a8a7a93c67b4ab047eceb976f46f2651ae16"
+  },
+  "qa/vercel-lock-update.log": {
+    "bytes": 21,
+    "sha256": "bf455d9fd603468d65b800d9953c3624093e52557c0e09a58cab1c4a2d0fd2b2"
+  },
+  "qa/remove-logo-html-build.log": {
+    "bytes": 1593,
+    "sha256": "89e60cd209ee5a9b68d0a80a96bbf11ddbe15270d5a4dfe760c11a6aeca9508f"
+  },
+  "qa/positive-vibe-screenshot.png": {
+    "bytes": 76638,
+    "sha256": "e27816c87892a6309d2fb065bd61c6e0b32804cd47cbe742837cd6a3b22aad9e"
+  },
+  "qa/Screenshot 2026-11-27 223830.png": {
+    "bytes": 25496,
+    "sha256": "320dc86ba6d31d5c4d4d4606e5e55ad679a490dcd4f46147359aa26b0af9ba1f"
+  },
+  "qa/thambi-live-check.json": {
+    "bytes": 913,
+    "sha256": "e56e9cf286d6d2a6e9dd89e9aeb1270e21fabc0203c4402c4330882dfbca2740"
+  },
+  "qa/order-service-buttons.png": {
+    "bytes": 557078,
+    "sha256": "1d8ea659a1da50b599579bb5c639c0a007b5c3a7cd1a317f5f046272d8804a47"
+  },
+  "qa/portfolio-live-click-results.json": {
+    "bytes": 1854,
+    "sha256": "6701635a6a42912f72dc1b91cdb921774bec4979040e72c1aa2e578a218ac33b"
+  },
+  "qa/remove-logo-build.log": {
+    "bytes": 1569,
+    "sha256": "800d8a6869216546c91713d6a2bef41354017b5853a512f702940efcd9b9e34c"
+  },
+  "qa/thambi-creative-desktop.png": {
+    "bytes": 190124,
+    "sha256": "d6e25246ac37e1ffef92566cb825694770802dbafd6f5e9cc4c427c975821e29"
+  },
+  "qa/logos-standalone.png": {
+    "bytes": 258142,
+    "sha256": "138f774a12853da0fe4f8e752cf9314ecd2a7a1f87d1cb923fb8ec40dc54bc2e"
+  },
+  "qa/html-export-build.log": {
+    "bytes": 1593,
+    "sha256": "187a3326aed5e20a096551e97663e55da036d6630de740a00656a8f03a6f9cc7"
+  },
+  "qa/desktop-final.png": {
+    "bytes": 555977,
+    "sha256": "e8860149d660659e6f8c7de8662c04be16c20c0f7ad5b8902e274d2e25a2cdde"
+  },
+  "qa/order-colours.png": {
+    "bytes": 255172,
+    "sha256": "4984075e694085b778d4d3ba13bac650a25039eddde2d4c962a5c9758289c82c"
+  },
+  "qa/free-demo-final-focus.log": {
+    "bytes": 1218,
+    "sha256": "8e4c549c6979f2d8bf84cb70acfad1bdcd1869aeb2da8bdc2408507117995a56"
+  },
+  "qa/food-posters-html.log": {
+    "bytes": 1593,
+    "sha256": "73b1374efcf716732bfcb32448347c1671db776ffcea496149e7f7aa39af52c1"
+  },
+  "qa/private-cloud-inquiries.csv": {
+    "bytes": 257,
+    "sha256": "5e60b8e025a073509f4f91fdcaa435ae8a3edc55e44416f55bfd4b006ad8ca8d"
+  },
+  "qa/private-legacy-inquiries.json": {
+    "bytes": 307,
+    "sha256": "0cde6d59cd973d7645b2ba3beb5b787fc0ef2b31624b6138887f80197ae6e195"
+  },
+  "qa/poster-recheck-build.log": {
+    "bytes": 1569,
+    "sha256": "df19599d1a4f34a242f218a2dadd20e38fe0c8d5f5ed5fb140f778c524cda6c6"
+  },
+  "qa/poster-build.log": {
+    "bytes": 1569,
+    "sha256": "025465a1caaaa461698715edfb25f0cfe23c5d324608c39a35fd3446abbe2d34"
+  },
+  "qa/vercel-cloud-check.log": {
+    "bytes": 781,
+    "sha256": "3dc609ae2caa6b2d2e4dea7f32e67f4d7a9c6c2300735d9de8b9c61f1081975a"
+  },
+  "qa/vercel-live-order.log": {
+    "bytes": 664,
+    "sha256": "5a881610c3d8f8137793bda28419bc30850d3d0c290ea1c3b4c36fc535a90c47"
+  },
+  "qa/creative-ai-buttons-html.log": {
+    "bytes": 1593,
+    "sha256": "3a2f9118791824685a1075cb569029dcff1308516a8cc7c4fc56c4a3b082ad58"
+  },
+  "qa/html-export-verification.json": {
+    "bytes": 321,
+    "sha256": "e2faae859330c28a2ea84ff1999b200741b8c6aa566a9fff830bdd54ce27989f"
+  },
+  "qa/html-export-creative.png": {
+    "bytes": 190114,
+    "sha256": "33ed299e2ada651799cb320393537df5c5f4474cd5eba9931cc198c007b0d38e"
+  },
+  "qa/posters-live-recheck.png": {
+    "bytes": 485018,
+    "sha256": "839f81332de8b0cc6fedc2ade4a2ee100915dd43be1ca540dcc74aa35f0a958b"
+  },
+  "qa/ai-video-services-desktop.png": {
+    "bytes": 165247,
+    "sha256": "6908ee13787a7aa6d3df09a038c9ba6110d3b5653e5636941f37666b6de99986"
+  },
+  "qa/order-top.png": {
+    "bytes": 323978,
+    "sha256": "5a6c0b78d83724be59d53e38eab8609c58ee21c1e1bc8729ea68ef6d6006b7c6"
+  },
+  "qa/vercel-orders-baseline.json": {
+    "bytes": 690,
+    "sha256": "ab9b51f2c02fbc55ced082017ecec8791663c2d4637204326bd7cfa742bf978c"
+  },
+  "qa/thambi-data-before.js": {
+    "bytes": 9144,
+    "sha256": "e8471f9b3c5b0ac239d6886c9df61015d954fc24c88d1fbf5352372550c0cfe6"
+  },
+  "qa/private-legacy-inquiries-final.json": {
+    "bytes": 307,
+    "sha256": "0cde6d59cd973d7645b2ba3beb5b787fc0ef2b31624b6138887f80197ae6e195"
+  },
+  "qa/Screenshot 2026-11-27 223113.png": {
+    "bytes": 40737,
+    "sha256": "f470f96ddb28ebac817704f76fdfa4be9f447353691d92620c2cbea4fbcb68fa"
+  },
+  "qa/capture-portfolio.mjs": {
+    "bytes": 1341,
+    "sha256": "76e1441217068df5b32aa69f09200f6ac3bd658c7013e27a5a907fe32eb2fd29"
+  },
+  "qa/new-logos-before.json": {
+    "bytes": 15450,
+    "sha256": "17533ca66e699b825bfa3342e4b15ce37b56a7302bfa50aac3158ad21433b880"
+  },
+  "qa/poster-modal.png": {
+    "bytes": 1001609,
+    "sha256": "134e9d00de9daef643c15e9663aa9192d0f01b58c3de0d1e540ef2bc7a7cfdea"
+  },
+  "qa/food-posters-mobile.png": {
+    "bytes": 212799,
+    "sha256": "2037c018d9d639bcf1e1eca3cca863f51ab75af8994ca82932c8eae275621ce6"
+  },
+  "qa/thambi-node-tests.log": {
+    "bytes": 9389,
+    "sha256": "78d4bb10596cc7c624c57f61dcc643a0e782f7ebecf57abc1d433a41047d2fd8"
+  },
+  "qa/vercel-node22-tests-final.log": {
+    "bytes": 12610,
+    "sha256": "86034b74e8caf183d5928978dcb96af6d84433c78790a0448b6f18e0d54549a1"
+  },
+  "qa/Screenshot 2026-11-27 223315.png": {
+    "bytes": 32428,
+    "sha256": "3b1f3cb66ad27f58c7e61582f13184dfba9e856ad2def05039358cf122f0d451"
+  },
+  "qa/remove-uiux-node.log": {
+    "bytes": 9156,
+    "sha256": "579c56427ca5c512732d98d666370def1dc81aeef1e1f03053373af46be88347"
+  },
+  "qa/logos-desktop.png": {
+    "bytes": 258142,
+    "sha256": "138f774a12853da0fe4f8e752cf9314ecd2a7a1f87d1cb923fb8ec40dc54bc2e"
+  },
+  "qa/ai-web-project-screenshot.png": {
+    "bytes": 252740,
+    "sha256": "0307230fbbc2fc2d607a88ce22bfb7f49954304f3c1020a448c8c052da587c9b"
+  },
+  "qa/live-order-confirmation.png": {
+    "bytes": 168520,
+    "sha256": "977a7fdf1abaa65215b2a04dc9fb20064c918e136e10566641e1bae7e99eb7d8"
+  },
+  "qa/vercel-data-preservation.json": {
+    "bytes": 178,
+    "sha256": "f07564a34d4d7ab4621abc1e6f0bbbe6faddad122762949a698f03af78084680"
+  },
+  "qa/order-service-buttons-tablet.png": {
+    "bytes": 333545,
+    "sha256": "41d7a8fdfe7d643c4a6a183ca8500c27a2ad1623dd6cfcb1b03457b94517275d"
+  },
+  "qa/poster-source-manifest.json": {
+    "bytes": 881,
+    "sha256": "175ec0533eceb4e5666b12e3a8281fef6cb01ecab95244e47efe73a348b2661a"
+  },
+  "qa/thambi-real-click-results.json": {
+    "bytes": 445,
+    "sha256": "79506dd16b1b9240e1f361afa70fa9a940dff07775f4952c5f257e342ea777ee"
+  },
+  "qa/order-blank-mobile.png": {
+    "bytes": 119429,
+    "sha256": "16ef6fe3a3e6664f2f6cc41119d978e35df0fa2a0016ec163df526f102047064"
+  },
+  "qa/demo-form-before.json": {
+    "bytes": 16481,
+    "sha256": "9f543741ef491c2351d949fc6683f3cf9639b266bc2bc90a45212004896a0815"
+  },
+  "qa/portfolio-before.json": {
+    "bytes": 10541,
+    "sha256": "8b49fcdaaed46ede8006a7cd5b46b7d5ef339828556d8a42aa04a09bb835b969"
+  },
+  "qa/thambi-browser-tests.log": {
+    "bytes": 10330,
+    "sha256": "f9db90f0b42abbc6196e508b677d94b94132c229620168e93c4d1971edc39951"
+  },
+  "qa/food-posters-node.log": {
+    "bytes": 12598,
+    "sha256": "a81d49a9a1771a1691206b8f38aac76471b4ec5d379fea32a8689f2d29afd70e"
+  },
+  "qa/mobile-top.png": {
+    "bytes": 234656,
+    "sha256": "2479abd07c94040187e8928ccb8bc958e4ab9e0bbc811bfec92a93f474cd9b90"
+  },
+  "qa/free-demo-desktop.png": {
+    "bytes": 122945,
+    "sha256": "ebd697a6bc10353d40642fd7f86d862720f6a6dc7ef49b2a31ee7e6acfe46748"
+  },
+  "qa/poster-IEEE Student Branch.png": {
+    "bytes": 151556,
+    "sha256": "a07924e7d99f80f03dd980bd19c586c0ed9b4f008372a621dfe12da3b9838ae4"
+  },
+  "qa/posters-mobile.png": {
+    "bytes": 137931,
+    "sha256": "9668c3ca420d5dff1f1706055498238993b1fe9a2f94f43739a99d2defe40080"
+  },
+  "qa/vercel-node22-build.log": {
+    "bytes": 1569,
+    "sha256": "25ed4f6726bb8e03648898d437e9ce18b36fa540503da5e3d3a32176873a8644"
+  },
+  "qa/logos-build.log": {
+    "bytes": 1569,
+    "sha256": "99a57df6c570d6527d6d2bd70bf4f6f24f77c154a68fa2388303711c55d49547"
+  },
+  "qa/ai-social-contact-mobile.png": {
+    "bytes": 120739,
+    "sha256": "aa0943858f9b5a17bae45cb9310f2a61f2053be5d4d09ca3e4194550838bf2ea"
+  },
+  "qa/poster-inquiry-before.json": {
+    "bytes": 11389,
+    "sha256": "03eb54ea5b941ea77bdaad95c702750f83310f5dfc4c6f75f00400c53cf57d5b"
+  },
+  "qa/portfolio-websites-mobile.png": {
+    "bytes": 143301,
+    "sha256": "f9e088d8fb9b84a55255ae36285fbbe6badec4a18654183931c5c66bd2857ae5"
+  },
+  "qa/desktop-full.png": {
+    "bytes": 1970792,
+    "sha256": "18bffd25509a40c36076fc6c01694b6d9dad1d95d164e9004810384be3f21eb1"
+  },
+  "qa/live-order-results.json": {
+    "bytes": 695,
+    "sha256": "5f1f93e27ee63ffc5d5cae9b8ca916a49e9dd07e7d0bf897a537cb8538462b44"
+  },
+  "qa/hero-during.png": {
+    "bytes": 547799,
+    "sha256": "a1535159c92cafa6ed34514b92259ed28d6d0aa614903ef320b05386cd6b9fdd"
+  },
+  "qa/thambi-live-original.png": {
+    "bytes": 279825,
+    "sha256": "76b26a02b3993f040cf27b608bd4268f30da133ee58f454b7d2c4dc228e98e64"
+  },
+  "qa/new-logos-build.log": {
+    "bytes": 1569,
+    "sha256": "9dfc41c1d16d98419c8ca4394e140a7ec5b6aeedfaa707b27c60c01d6648e5a4"
+  },
+  "qa/hero-before-files.json": {
+    "bytes": 9554,
+    "sha256": "b16667d619ffb32e844fde9efda4ddd68eae83c92e09410fa5a82745fdcb7c4c"
+  },
+  "qa/portfolio-App-before.jsx": {
+    "bytes": 28921,
+    "sha256": "43a410524d37de0746ac621b5f72888d848eacd1b3678a3c699ed1b162ab630c"
+  },
+  "qa/hs-web-studio-screenshot.png": {
+    "bytes": 1285818,
+    "sha256": "0f3cb440fb9c1919eecfec38da0fb24128eba2e313d55983e95f36e54cab9ab1"
+  },
+  "qa/vercel-live-inquiry.log": {
+    "bytes": 194,
+    "sha256": "5a9654d9c564e19bea1bed555a209410ec358c8902e014b99a2d77bdaee9bf7f"
+  },
+  "qa/remove-uiux-browser.log": {
+    "bytes": 1397,
+    "sha256": "de9c14a613d80e8ecc20187a61fade50eb253aa6c086c3229be4c1eb14d2e9d2"
+  },
+  "qa/logos-data-before.js": {
+    "bytes": 9481,
+    "sha256": "cd24c206de5f63526438f37fb0a677645b8877ac3be23172c05049619be60289"
+  },
+  "qa/inquiry-consent-unchecked.png": {
+    "bytes": 92968,
+    "sha256": "6847e501497fc26d6b387fd8009d28675143a16d5446daf281a43a8ed32f22e9"
+  },
+  "qa/Screenshot 2026-11-27 223516.png": {
+    "bytes": 10142,
+    "sha256": "c6cfa5fc503106973dc2859aa92731556e4435949860e77f6e4bea6e3f097128"
+  },
+  "qa/check-portfolio-live-links.mjs": {
+    "bytes": 1765,
+    "sha256": "854afa6ec18fb8679d764c50a293931c3833a98bb53cae69e3dcc3be57b920e1"
+  },
+  "qa/demo-app-before.jsx": {
+    "bytes": 29158,
+    "sha256": "b51e11173ecb7c4ebfba5f9f45d8aabdb42886bcbed8f462fc007e515db37a17"
+  },
+  "qa/poster-node-test.log": {
+    "bytes": 9140,
+    "sha256": "0cc58f1834e648ed9cfd398547c6d4729d4a2c12bec0859e62bd257a5e6c271f"
+  },
+  "qa/free-demo-mobile.png": {
+    "bytes": 121305,
+    "sha256": "0aa77aef5b9baf35c82aa44c03b942f126454fe3219c8f3cfcaad47cdbad335d"
+  },
+  "qa/production-full.png": {
+    "bytes": 2142122,
+    "sha256": "45ac1c9e285538c02dd33757e659be1bbdfdc3a4abbfd6beb1dfcd6e3f4f4e66"
+  },
+  "qa/free-demo-build.log": {
+    "bytes": 1569,
+    "sha256": "b216034747e5448c7626c1db4ede899dceccaae333abdf7c015f9b573603c6f9"
+  },
+  "qa/free-demo-html-build.log": {
+    "bytes": 1593,
+    "sha256": "dad28e5902d606508ea7b4d9b8ecb23c587ce02cb1c76a815cb89022e0cb01b3"
+  },
+  "qa/poster-To (7).png": {
+    "bytes": 165524,
+    "sha256": "13b1c93ebf91b8e45e0876e302dbffe5199e38c2316eb2c5a2f5efc7bae96ae7"
+  },
+  "qa/order-mobile.png": {
+    "bytes": 103372,
+    "sha256": "a991144b764fc988d0f4e301c973f193a6b19f7f47a0d4a796f2ca7a79280c14"
+  },
+  "qa/free-demo-node.log": {
+    "bytes": 14373,
+    "sha256": "566de40426c68e4db323abf02d86ee63ad4824530edd2becee2fa714cfd1c756"
+  },
+  "qa/vercel-node22-tests-initial.log": {
+    "bytes": 10372,
+    "sha256": "3206f8cb9d8c3c02cf307eaa8cc06ea6108f5426d173946405b591fe8136acd2"
+  },
+  "qa/thambi-before.json": {
+    "bytes": 12791,
+    "sha256": "e848ba6b4b37b3a214e554d0530a05e0554b100fcefed059ef19bc3531aeb520"
+  },
+  "qa/vercel-node22-browser.log": {
+    "bytes": 7437,
+    "sha256": "6a88e2e009dbee453102b4af30652122e3ce647e0c127cfeb41a122f751c5f79"
+  },
+  "qa/logos-browser.log": {
+    "bytes": 7437,
+    "sha256": "c8763767eb9a085569caf2af08155e0ef22f200416c49e168daa576fb8283b47"
+  },
+  "qa/new-logos-node.log": {
+    "bytes": 12839,
+    "sha256": "f834d4af0a023395f1cf40a423972a711aece9ba68ea8ee11cf5af11f8c6fc4f"
+  },
+  "qa/blank-form-before.json": {
+    "bytes": 10154,
+    "sha256": "5f6fbbdc070d572db8960d3af25208510d139944107ac0f41b1537deb13a40b8"
+  },
+  "qa/posters-desktop.png": {
+    "bytes": 474092,
+    "sha256": "81943cc4a3729cbc68ac0cc0029f9eddc30e946096c4942deccc89a040ec8c33"
+  },
+  "qa/logos-node.log": {
+    "bytes": 9598,
+    "sha256": "d8bd390214df4741369491c819336f79e1d42e533edc59e5a90cc4a445a632d7"
+  },
+  "qa/remove-logo-node.log": {
+    "bytes": 12599,
+    "sha256": "0756feb35349b2c5877554db3f22c1fbd39026e249350b5bd061a77ffebc6947"
+  },
+  "qa/ai-social-final-focus.log": {
+    "bytes": 2000,
+    "sha256": "ccf3c5576b1af3ab8ec320239e578ec94d9ff043772d1c9f3ba6ba36b32d1229"
+  },
+  "qa/inquiry-consent-checked.png": {
+    "bytes": 104117,
+    "sha256": "3058822a9b0286467c10aec954c47c2ea5f13ceb2b1922b8a29b6932cd7f9354"
+  },
+  "qa/logos-before.json": {
+    "bytes": 13099,
+    "sha256": "6c941355d43e3cc2af63073626f318ffb3a90bed003b3d9b5e6b4bcdcebb9b26"
+  },
+  "qa/hero-after.png": {
+    "bytes": 547905,
+    "sha256": "3a5cdf6135a443d407d34406cbb20d2480f9ec205b9f6bb71a74b8e6a816080b"
+  },
+  "qa/order-fix-before.json": {
+    "bytes": 10041,
+    "sha256": "84afbc43a21c6fdbfb6e988e2e1152c0ba72c9fa125d069bd9fdf64db77b951c"
+  },
+  "qa/vercel-node22-tests.log": {
+    "bytes": 12607,
+    "sha256": "e78d63c9ae8e24197b11143ef20d5281ad17c3e9531d0eb736b59355d75b86cc"
+  },
+  "qa/mobile-full.png": {
+    "bytes": 1225194,
+    "sha256": "9dc814240721ff88b5215c2eec9337f970cd6ca858d51a35e28513862efc4599"
+  },
+  "qa/new-logos-desktop.png": {
+    "bytes": 270075,
+    "sha256": "44c3d02be3ad6c80a2cf0504326ded150de0122eed251e2452e6c9ddce6855a1"
+  },
+  "qa/node22-install.log": {
+    "bytes": 24,
+    "sha256": "f6b3015540a8faaeab0d34bc590d69ab23310b3000fe44bf48780dbb883292f1"
+  },
+  "qa/ai-social-html.log": {
+    "bytes": 1593,
+    "sha256": "c025445dc71855ce4ab2208e2c1b3e81ee016be77f9b84a00508c3ec5107b1ab"
+  },
+  "qa/portfolio-live-sources.json": {
+    "bytes": 1449,
+    "sha256": "f64e373b8031941b4d47b312939e9a7623cf8dc1f279429b5f38a106c4459668"
+  },
+  "qa/creative-ai-buttons-node.log": {
+    "bytes": 14430,
+    "sha256": "c32a73872fe51ad44ded4c589e33894cdabda88a864e663e180e9514f7829ebe"
+  },
+  "qa/vercel-before.json": {
+    "bytes": 14215,
+    "sha256": "82435525efeb017cdc9c6d90deada2cd3c4a3187aa072d2e6a7024231088ab6f"
+  },
+  "qa/cta.png": {
+    "bytes": 120170,
+    "sha256": "e8006270277ce7f196f52d934ab888c2551f5659a4020d84f69cb81a59b76ead"
+  },
+  "qa/order-blank-desktop.png": {
+    "bytes": 280948,
+    "sha256": "253ff0763a7d56dd9512454c009d839482fe435b71093c7be6f9bff75a116f78"
+  },
+  "qa/waste2worth-screenshot.png": {
+    "bytes": 41313,
+    "sha256": "a5a4faca09b2b2c5fec5d94250433e389b44a3fbde4a16c65eb898521ac37a5e"
+  },
+  "qa/food-posters-build.log": {
+    "bytes": 1569,
+    "sha256": "e73d086c7158a97f6630fa29ddcac0771b8354fc1e0052b69fbbda71ab329da3"
+  },
+  "qa/poster-final-focus.log": {
+    "bytes": 1397,
+    "sha256": "2da514dcd4b20055bc488a3db4905a832f054be79b63de78a5d46e1af4dbcb90"
+  },
+  "qa/new-logos-browser.log": {
+    "bytes": 2235,
+    "sha256": "3f96802944ffee3932c36e7f07587c27b62cbe1ea2ce31f5c8a679e0f797ead7"
+  },
+  "qa/remove-logo-browser.log": {
+    "bytes": 2201,
+    "sha256": "b28702bc450345d375647ef1288f0ed47d5bc94ea00cc643bb5b4687275b3150"
+  },
+  "qa/food-posters-before.json": {
+    "bytes": 14920,
+    "sha256": "b81ff6ae6bdd7e5d83f6a0ef287ab5fe1ccef27cb31486b9765012f2108e5231"
+  },
+  "qa/free-demo-focused.log": {
+    "bytes": 3279,
+    "sha256": "86740690951deda16e83861df070b8ec649c422b8e7bfd54363bf9f4c8772b3e"
+  },
+  "qa/thambi-build.log": {
+    "bytes": 1569,
+    "sha256": "2c3e2a099c547bb24d54afca71a849088c700eacb8baa8a87d72daca4120ac20"
+  },
+  "qa/waste2worth-final-attempt.png": {
+    "bytes": 41516,
+    "sha256": "85a9953415ca74b31c8f7dba155b6aad80eef9fb135d158e161f41696663924d"
+  },
+  "qa/remove-logo-photos-before.json": {
+    "bytes": 15752,
+    "sha256": "77880a6c77479ec725372689a83f2bfd2a5215f4bfd3a970244d5880a16e5b87"
+  },
+  "qa/ai-social-build.log": {
+    "bytes": 1569,
+    "sha256": "1dcaf2bd9c1ffba101755095c1c2f98716c40b00bbafacdd87542646b53fc461"
+  },
+  "qa/creative-ai-buttons-browser.log": {
+    "bytes": 8693,
+    "sha256": "1d633634f13c00935c11a09aa6d70eb20c097bcc753e957c8bd6cc61a0b1664e"
+  },
+  "qa/food-posters-browser.log": {
+    "bytes": 2200,
+    "sha256": "cd0bca0840e671e071172c528cd424d932d17eaa1785ad4b653b9236ff97e233"
+  },
+  "qa/logos-html-build.log": {
+    "bytes": 1593,
+    "sha256": "f10d36c1a8cbc115f37ca6e803e3d1d38d5c52ab4f8135009a144148b47afa1f"
+  },
+  "qa/new-logos-html.log": {
+    "bytes": 1593,
+    "sha256": "461e16616563e331fb972a62e3924de69158590afd5be05586d18a9729690aea"
+  },
+  "qa/posters-recheck-mobile.png": {
+    "bytes": 137225,
+    "sha256": "c64fb4921567a8460ee355d8409219ab692ed76791cb7bc413abb370bd3dc744"
+  },
+  "qa/poster-recheck-tests.log": {
+    "bytes": 1396,
+    "sha256": "a25abfb58bba4a4b6d46a6e2cfa89a16c68dfc3b1d506f71b1eef41f32c0f341"
+  },
+  "qa/ai-social-browser.log": {
+    "bytes": 8588,
+    "sha256": "ead380d8f4dec6d2f62362714766e86f673d8faa09345bee365b52f242205aec"
+  },
+  "qa/free-demo-browser-full.log": {
+    "bytes": 8025,
+    "sha256": "310618a81cb71d3b4f6b2992ab1f4ef28f88d61bb310a21988d3710cf6c12234"
+  },
+  "qa/ai-video-services-mobile.png": {
+    "bytes": 159783,
+    "sha256": "9d18bab7dcaf000d4be684c5c3f872c6adffc5330008b5144ef43c8e49d5859a"
+  },
+  "qa/ai-social-before.json": {
+    "bytes": 12168,
+    "sha256": "627fa0801189a975ea2adcbac0b2a9141303195a34b5ad1a514525007ccbb86b"
+  },
+  "qa/thambi-browser-final.log": {
+    "bytes": 7042,
+    "sha256": "f767d7b43736a320d183bcc48a0f29d6c12cd3897a45272f0139dfa510628e9f"
+  },
+  "qa/poster-browser-test.log": {
+    "bytes": 6605,
+    "sha256": "a679fb1b6cff590756eac478c58d3820f1f2db84bc234e5a9340ca2fe4820ea8"
+  },
+  "qa/vercel-live-large-order.log": {
+    "bytes": 739,
+    "sha256": "ac4344a4e8c19baa3c62299782c9be4f93620a72d4b01472f9972be6346c5c76"
+  },
+  "qa/creative-ai-buttons-build.log": {
+    "bytes": 1569,
+    "sha256": "a2ca86a7872a5efa17461c86b827461ff713d0b89448f915abd639d93d8d1f53"
+  },
+  "qa/portfolio-websites-desktop.png": {
+    "bytes": 490357,
+    "sha256": "5944e1bf1f4d16044fcc944bab3c1ff6d21018df1d7ef2baee1652a5c5883c48"
+  },
+  "qa/node22/package.json": {
+    "bytes": 51,
+    "sha256": "38ddb561823d806c75f866dce5da3658d4343312c41f2299839bae3c05c7e5a4"
+  },
+  "qa/vercel-live-large-order/live-order-confirmation.png": {
+    "bytes": 168772,
+    "sha256": "60df81111564d5fc4e46b0d233c912c5030ad087b5762b0dbfe7ec25e1653e08"
+  },
+  "qa/vercel-live-large-order/live-order-results.json": {
+    "bytes": 770,
+    "sha256": "b3960856a1942bfefb91a264db66c8489b2bf1c19b18b73ecaf561e6943eee41"
+  },
+  "qa/html-export-build/website.js": {
+    "bytes": 633918,
+    "sha256": "f0358cce96320841935d7d31c2ff9bb176f9704d9d4681ee3ef7d66109f6583e"
+  },
+  "qa/html-export-build/style.css": {
+    "bytes": 160866,
+    "sha256": "7209805e741078b938ff5a16d57f8b98612e0c7f33f815faa709809924ff5b33"
+  },
+  "qa/vercel-live-order/live-order-confirmation.png": {
+    "bytes": 169002,
+    "sha256": "afe5d26679fcb84095e45d2d76d2f1728c34e0f292e4d8cc9187c47f994ce31f"
+  },
+  "qa/vercel-live-order/live-order-results.json": {
+    "bytes": 695,
+    "sha256": "f9a19287ff00e359707d20a35b47163146d780f223f8b25c06b627a0ff002516"
+  },
+  "qa/standalone-html-export/main.jsx": {
+    "bytes": 543,
+    "sha256": "1ea259af95e5bea48361e6ea08f89245dd90359515555c9d3d5ab416408bb792"
+  },
+  "qa/standalone-html-export/build.mjs": {
+    "bytes": 3759,
+    "sha256": "4491f47e223c00af789c589ee4b1bf57a4ae89e3fec92f6368ddcb6f2a4e5c25"
+  },
+  "qa/blank-form-live/live-order-confirmation.png": {
+    "bytes": 168365,
+    "sha256": "4145c9a766e56716fc7d9d95a7eaa4d545984415a782903b6130e5834e740768"
+  },
+  "qa/blank-form-live/live-order-results.json": {
+    "bytes": 695,
+    "sha256": "1b289d9e9ab9662e213958908eac78d785f24ac299b21c6f1ae30cebe9f35eba"
+  }
+}

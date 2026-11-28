@@ -1,0 +1,20 @@
+{
+  "testedAt": "2026-11-28T04:11:56.123Z",
+  "realDatabase": true,
+  "externalWhatsAppDelivery": "Not attempted — official destination intercepted in browser; customer must press Send.",
+  "passed": true,
+  "vercelDirectUploadsVerified": true,
+  "privateReferenceBytes": 5242880,
+  "testOrderId": "HSN-20261128-1733542D67",
+  "sevenSectionsVerified": true,
+  "exactHexAndFontsVerified": true,
+  "privateFileRoundTrip": true,
+  "anonymousReadWriteAndDownloadBlocked": true,
+  "signedFileAccessVerified": true,
+  "duplicateSubmitPrevented": true,
+  "retryReturnsSameOrder": true,
+  "directRouteRefresh": true,
+  "whatsappNavigationAfterDatabaseResponse": true,
+  "whatsappDestination": "919487315766",
+  "messageEncodingVerified": true
+}

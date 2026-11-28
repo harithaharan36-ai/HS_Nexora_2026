@@ -1,0 +1,13 @@
+
+Running 8 tests using 1 worker
+
+  ✓  1 tests/demo-request.spec.js:10:1 › exact copy, exactly four details plus one textarea, eight services, blank state and unchecked consent (1.3s)
+  ✓  2 tests/demo-request.spec.js:16:1 › button stays disabled until every field is valid and consent checked, and disables again when cleared (2.2s)
+  ✓  3 tests/demo-request.spec.js:21:1 › description counter updates through valid boundaries and enforces the 5000-character limit (1.4s)
+  ✓  4 tests/demo-request.spec.js:24:1 › direct WhatsApp handoff has the exact recipient and all complete Unicode details, with no API call (2.0s)
+  ✓  5 tests/demo-request.spec.js:27:1 › blocked or throwing popups retain the complete form and show a direct manual-send link (1.6s)
+  ✓  6 tests/demo-request.spec.js:30:1 › a real new tab navigates to the exact encoded WhatsApp draft (external destination intercepted) (1.3s)
+  ✓  7 tests/demo-request.spec.js:33:1 › connection failures and database unavailability cannot block the client-only demo (1.5s)
+  ✓  8 tests/demo-request.spec.js:36:1 › two-column desktop layout and mobile fields remain responsive without horizontal overflow (1.9s)
+
+  8 passed (14.2s)

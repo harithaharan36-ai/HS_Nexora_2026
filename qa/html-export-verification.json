@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "filters": true,
+  "allProjects": 14,
+  "posters": 5,
+  "creative": 3,
+  "fullSizePoster": true,
+  "localOrderNavigation": true,
+  "orderSections": 7,
+  "offlineNoFakeSave": true,
+  "responsiveWidths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "runtimeErrors": [],
+  "externalAssetRequests": []
+}

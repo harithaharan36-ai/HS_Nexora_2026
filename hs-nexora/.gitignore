@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+data/*.sqlite*
+test-results/
+playwright-report/
+data/*.csv
+
+data/*.json
+.vercel/

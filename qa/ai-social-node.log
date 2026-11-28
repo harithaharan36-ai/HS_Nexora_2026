@@ -1,0 +1,407 @@
+
+> hs-nexora-studio@2.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: health reports the configured Supabase repository
+ok 1 - health reports the configured Supabase repository
+  ---
+  duration_ms: 40.166049
+  type: 'test'
+  ...
+# Subtest: valid inquiry is stored before confirmation; no invented notification
+ok 2 - valid inquiry is stored before confirmation; no invented notification
+  ---
+  duration_ms: 29.55553
+  type: 'test'
+  ...
+# Subtest: rejects invalid email without insertion
+ok 3 - rejects invalid email without insertion
+  ---
+  duration_ms: 11.374374
+  type: 'test'
+  ...
+# Subtest: honeypot blocks spam without fake success
+ok 4 - honeypot blocks spam without fake success
+  ---
+  duration_ms: 7.709904
+  type: 'test'
+  ...
+# Subtest: consent is required
+ok 5 - consent is required
+  ---
+  duration_ms: 6.773053
+  type: 'test'
+  ...
+# Subtest: invalid session fails honestly
+ok 6 - invalid session fails honestly
+  ---
+  duration_ms: 5.341218
+  type: 'test'
+  ...
+# Subtest: one-use tokens prevent duplicate replay
+ok 7 - one-use tokens prevent duplicate replay
+  ---
+  duration_ms: 11.820468
+  type: 'test'
+  ...
+# Subtest: rate limiter rejects further submissions
+ok 8 - rate limiter rejects further submissions
+  ---
+  duration_ms: 9.466235
+  type: 'test'
+  ...
+# Subtest: cross-site POST is blocked
+ok 9 - cross-site POST is blocked
+  ---
+  duration_ms: 2.896546
+  type: 'test'
+  ...
+# Subtest: private inquiries are not publicly listed
+ok 10 - private inquiries are not publicly listed
+  ---
+  duration_ms: 3.349987
+  type: 'test'
+  ...
+# Subtest: free demo has exactly the eight requested services and the WhatsApp consent
+ok 11 - free demo has exactly the eight requested services and the WhatsApp consent
+  ---
+  duration_ms: 1.182375
+  type: 'test'
+  ...
+# Subtest: empty required fields, invalid emails, invalid phones, missing consent and short description block submission
+ok 12 - empty required fields, invalid emails, invalid phones, missing consent and short description block submission
+  ---
+  duration_ms: 0.936704
+  type: 'test'
+  ...
+# Subtest: 20 and 5000 characters are accepted, 5001 rejected, and whitespace cannot satisfy minimum length
+ok 13 - 20 and 5000 characters are accepted, 5001 rejected, and whitespace cannot satisfy minimum length
+  ---
+  duration_ms: 1.268568
+  type: 'test'
+  ...
+# Subtest: direct WhatsApp URL targets the exact official recipient and includes every complete encoded detail
+ok 14 - direct WhatsApp URL targets the exact official recipient and includes every complete encoded detail
+  ---
+  duration_ms: 0.658068
+  type: 'test'
+  ...
+# Subtest: maximum-length project details are not truncated in the WhatsApp message
+ok 15 - maximum-length project details are not truncated in the WhatsApp message
+  ---
+  duration_ms: 0.852066
+  type: 'test'
+  ...
+# Subtest: existing service entry points map into the simplified options without changing full-order services
+ok 16 - existing service entry points map into the simplified options without changing full-order services
+  ---
+  duration_ms: 0.237238
+  type: 'test'
+  ...
+# Subtest: saved inquiry returns the exact destination and complete encoded, normalized details
+ok 17 - saved inquiry returns the exact destination and complete encoded, normalized details
+  ---
+  duration_ms: 68.544118
+  type: 'test'
+  ...
+# Subtest: optional customer WhatsApp may be blank without changing the studio destination
+ok 18 - optional customer WhatsApp may be blank without changing the studio destination
+  ---
+  duration_ms: 13.704093
+  type: 'test'
+  ...
+# Inquiry storage failed: unknown
+# Subtest: validation or database failure never provides a WhatsApp draft or saved confirmation
+ok 19 - validation or database failure never provides a WhatsApp draft or saved confirmation
+  ---
+  duration_ms: 14.441939
+  type: 'test'
+  ...
+# Subtest: six supplied posters use local thumbnails and byte-identical full-size originals
+ok 20 - six supplied posters use local thumbnails and byte-identical full-size originals
+  ---
+  duration_ms: 14.851071
+  type: 'test'
+  ...
+# Subtest: hero holds for 300ms then accelerates under gravity for 900ms
+ok 21 - hero holds for 300ms then accelerates under gravity for 900ms
+  ---
+  duration_ms: 0.82782
+  type: 'test'
+  ...
+# Subtest: contact springs lose energy and rebound by 14%, 5%, 1.2% of original logo height
+ok 22 - contact springs lose energy and rebound by 14%, 5%, 1.2% of original logo height
+  ---
+  duration_ms: 0.23305
+  type: 'test'
+  ...
+# Subtest: all contacts are position-continuous, never pass through support
+ok 23 - all contacts are position-continuous, never pass through support
+  ---
+  duration_ms: 2.434369
+  type: 'test'
+  ...
+# Subtest: impact pulse begins at the collision, with subtle bounded platform compression
+ok 24 - impact pulse begins at the collision, with subtle bounded platform compression
+  ---
+  duration_ms: 2.022926
+  type: 'test'
+  ...
+# Subtest: 350ms damped settle ends at exactly zero, indefinitely
+ok 25 - 350ms damped settle ends at exactly zero, indefinitely
+  ---
+  duration_ms: 0.776424
+  type: 'test'
+  ...
+# Subtest: motion scales with measured artwork height without changing geometry
+ok 26 - motion scales with measured artwork height without changing geometry
+  ---
+  duration_ms: 0.236759
+  type: 'test'
+  ...
+# Subtest: fresh order contains no customer preferences and starts at exactly 0/7
+ok 27 - fresh order contains no customer preferences and starts at exactly 0/7
+  ---
+  duration_ms: 8.466833
+  type: 'test'
+  ...
+# Subtest: progress runs from zero through seven using actual validated sections
+ok 28 - progress runs from zero through seven using actual validated sections
+  ---
+  duration_ms: 3.641666
+  type: 'test'
+  ...
+# Subtest: invalid email and partial required choices do not complete a section
+ok 29 - invalid email and partial required choices do not complete a section
+  ---
+  duration_ms: 2.500354
+  type: 'test'
+  ...
+# Subtest: clearing any required choice immediately decreases progress
+ok 30 - clearing any required choice immediately decreases progress
+  ---
+  duration_ms: 1.694657
+  type: 'test'
+  ...
+# Subtest: conditional fields remain required even with unrelated blank enums
+ok 31 - conditional fields remain required even with unrelated blank enums
+  ---
+  duration_ms: 1.135356
+  type: 'test'
+  ...
+# Subtest: one/two/three-font combinations require exactly the chosen font roles
+ok 32 - one/two/three-font combinations require exactly the chosen font roles
+  ---
+  duration_ms: 1.038586
+  type: 'test'
+  ...
+# Subtest: optional fields may remain empty and are not replaced by sample preferences
+ok 33 - optional fields may remain empty and are not replaced by sample preferences
+  ---
+  duration_ms: 0.952755
+  type: 'test'
+  ...
+# Subtest: fresh state factories do not share mutable palette or option values
+ok 34 - fresh state factories do not share mutable palette or option values
+  ---
+  duration_ms: 0.40814
+  type: 'test'
+  ...
+# Subtest: colour library has 272 named, unique exact colours across 17 categories
+ok 35 - colour library has 272 named, unique exact colours across 17 categories
+  ---
+  duration_ms: 1.092415
+  type: 'test'
+  ...
+# Subtest: 60 coordinated four-shade palettes and 19 real font families
+ok 36 - 60 coordinated four-shade palettes and 19 real font families
+  ---
+  duration_ms: 0.245072
+  type: 'test'
+  ...
+# Subtest: six harmony algorithms produce valid exact four-shade combinations
+ok 37 - six harmony algorithms produce valid exact four-shade combinations
+  ---
+  duration_ms: 0.587868
+  type: 'test'
+  ...
+# Subtest: schema enforces required and conditional fields; font mode and reference normalization
+ok 38 - schema enforces required and conditional fields; font mode and reference normalization
+  ---
+  duration_ms: 8.048935
+  type: 'test'
+  ...
+# Subtest: WhatsApp uses official Indian destination and encodes the complete message
+ok 39 - WhatsApp uses official Indian destination and encodes the complete message
+  ---
+  duration_ms: 0.674366
+  type: 'test'
+  ...
+# Subtest: unconfigured Supabase blocks orders and admin without fake success
+ok 40 - unconfigured Supabase blocks orders and admin without fake success
+  ---
+  duration_ms: 89.612962
+  type: 'test'
+  ...
+# Subtest: order is saved with exact roles and complete information before WhatsApp is returned
+ok 41 - order is saved with exact roles and complete information before WhatsApp is returned
+  ---
+  duration_ms: 17.569826
+  type: 'test'
+  ...
+# Subtest: private file upload precedes database insert; no public path is returned to customer
+ok 42 - private file upload precedes database insert; no public path is returned to customer
+  ---
+  duration_ms: 14.140271
+  type: 'test'
+  ...
+# Order request failed: ORDER_SAVE_FAILED
+# Subtest: failed database write cleans uploaded files and never offers a WhatsApp link
+ok 43 - failed database write cleans uploaded files and never offers a WhatsApp link
+  ---
+  duration_ms: 11.750685
+  type: 'test'
+  ...
+# Order request failed: FILE_UPLOAD_FAILED
+# Subtest: failed upload never saves a partial order
+ok 44 - failed upload never saves a partial order
+  ---
+  duration_ms: 11.586627
+  type: 'test'
+  ...
+# Subtest: invalid image content and honeypot data are rejected
+ok 45 - invalid image content and honeypot data are rejected
+  ---
+  duration_ms: 19.598412
+  type: 'test'
+  ...
+# Subtest: same token/request retry is idempotent and does not create another order
+ok 46 - same token/request retry is idempotent and does not create another order
+  ---
+  duration_ms: 11.414561
+  type: 'test'
+  ...
+# Subtest: admin requires an authenticated encrypted session and allow-listed membership
+ok 47 - admin requires an authenticated encrypted session and allow-listed membership
+  ---
+  duration_ms: 19.88025
+  type: 'test'
+  ...
+# Subtest: authorized admin can read, update status and request a short-lived private reference
+ok 48 - authorized admin can read, update status and request a short-lived private reference
+  ---
+  duration_ms: 20.910412
+  type: 'test'
+  ...
+# Subtest: same request UUID is recovered after a new form session without duplicate uploads or orders
+ok 49 - same request UUID is recovered after a new form session without duplicate uploads or orders
+  ---
+  duration_ms: 13.068328
+  type: 'test'
+  ...
+# Subtest: configured Supabase client can initialize on Node 20 without native WebSocket
+ok 50 - configured Supabase client can initialize on Node 20 without native WebSocket
+  ---
+  duration_ms: 4.378326
+  type: 'test'
+  ...
+# Subtest: blank required preferences are rejected without an order or WhatsApp URL
+ok 51 - blank required preferences are rejected without an order or WhatsApp URL
+  ---
+  duration_ms: 7.89756
+  type: 'test'
+  ...
+# Subtest: server saves blank optional preferences without adding sample colours or other defaults
+ok 52 - server saves blank optional preferences without adding sample colours or other defaults
+  ---
+  duration_ms: 7.533508
+  type: 'test'
+  ...
+# Subtest: Vercel signed-upload flow validates private bytes, saves metadata, and cancellation retains saved references
+ok 53 - Vercel signed-upload flow validates private bytes, saves metadata, and cancellation retains saved references
+  ---
+  duration_ms: 12.976912
+  type: 'test'
+  ...
+# Subtest: forged direct-reference tickets never create an order or a WhatsApp link
+ok 54 - forged direct-reference tickets never create an order or a WhatsApp link
+  ---
+  duration_ms: 11.297793
+  type: 'test'
+  ...
+# Subtest: portfolio keeps all five remaining original concepts and adds four exact live Website projects with local previews
+ok 55 - portfolio keeps all five remaining original concepts and adds four exact live Website projects with local previews
+  ---
+  duration_ms: 1.520614
+  type: 'test'
+  ...
+# Subtest: Thambi Sorry is a separate Creative Designs live project with a local actual screenshot
+ok 56 - Thambi Sorry is a separate Creative Designs live project with a local actual screenshot
+  ---
+  duration_ms: 0.305503
+  type: 'test'
+  ...
+# Subtest: uploaded logo photos are removed while the original Aureum logo remains
+ok 57 - uploaded logo photos are removed while the original Aureum logo remains
+  ---
+  duration_ms: 0.225208
+  type: 'test'
+  ...
+# Subtest: four new supplied logos retain exact original image bytes and appear only under Logos
+ok 58 - four new supplied logos retain exact original image bytes and appear only under Logos
+  ---
+  duration_ms: 6.685393
+  type: 'test'
+  ...
+# Subtest: Node is pinned to 22.x and the clean lock has no SQLite/native compilation dependency
+ok 59 - Node is pinned to 22.x and the clean lock has no SQLite/native compilation dependency
+  ---
+  duration_ms: 2.25614
+  type: 'test'
+  ...
+# Subtest: opaque hashed sessions survive separate stores, enforce scope/IP/expiry and bind atomically
+ok 60 - opaque hashed sessions survive separate stores, enforce scope/IP/expiry and bind atomically
+  ---
+  duration_ms: 2.08981
+  type: 'test'
+  ...
+# Subtest: a token issued by one Express instance saves through another; replay cannot insert twice
+ok 61 - a token issued by one Express instance saves through another; replay cannot insert twice
+  ---
+  duration_ms: 82.568595
+  type: 'test'
+  ...
+# Subtest: legacy migration is idempotent, verifies every field and refuses to overwrite conflicting data
+ok 62 - legacy migration is idempotent, verifies every field and refuses to overwrite conflicting data
+  ---
+  duration_ms: 1.499274
+  type: 'test'
+  ...
+# Subtest: private upload tickets reject tampering, wrong form sessions and wrong order IDs
+ok 63 - private upload tickets reject tampering, wrong form sessions and wrong order IDs
+  ---
+  duration_ms: 1.02171
+  type: 'test'
+  ...
+# Subtest: Vercel sends reference bytes to the signed private-storage URL, never through the function
+ok 64 - Vercel sends reference bytes to the signed private-storage URL, never through the function
+  ---
+  duration_ms: 1.40531
+  type: 'test'
+  ...
+# Subtest: failed direct upload attempts safe cancellation and does not return finalization tickets
+ok 65 - failed direct upload attempts safe cancellation and does not return finalization tickets
+  ---
+  duration_ms: 1.539666
+  type: 'test'
+  ...
+1..65
+# tests 65
+# suites 0
+# pass 65
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11989.239446

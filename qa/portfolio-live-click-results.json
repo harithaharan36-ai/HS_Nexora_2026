@@ -1,0 +1,61 @@
+{
+  "testedAt": "2026-11-27T16:28:25.978Z",
+  "results": [
+    {
+      "name": "HS Web Studio",
+      "expected": "https://hs-web-studio-zda.caffeine.xyz/",
+      "openedUrl": "https://hs-web-studio-zda.caffeine.xyz/",
+      "exactUrl": true,
+      "newTab": true,
+      "openerIsNull": true,
+      "title": "",
+      "headings": [
+        "Your Vision, Our Expertise — Custom Websites Built for You",
+        "We Build & Deliver Your Perfect Website",
+        "Projects We've Built for Clients",
+        "Meet Our Dream Team",
+        "Ready to Start Your Project?"
+      ]
+    },
+    {
+      "name": "Positive Vibe",
+      "expected": "https://subahariharanhspositivevibe.lovable.app/",
+      "openedUrl": "https://subahariharanhspositivevibe.lovable.app/",
+      "exactUrl": true,
+      "newTab": true,
+      "openerIsNull": true,
+      "title": "Lovable App",
+      "headings": [
+        "HS Positive Vibe",
+        "Welcome to HS Positive Vibe"
+      ]
+    },
+    {
+      "name": "Waste2Worth",
+      "expected": "https://waste2worth.youware.app/",
+      "openedUrl": "https://waste2worth.youware.app/",
+      "exactUrl": true,
+      "newTab": true,
+      "openerIsNull": true,
+      "title": "Just a moment...",
+      "headings": [
+        "waste2worth.youware.app",
+        "Performing security verification",
+        "Verification successful. Waiting for waste2worth.youware.app to respond"
+      ]
+    },
+    {
+      "name": "AI Web Project",
+      "expected": "https://harithaharan36-ai.github.io/aiweb/",
+      "openedUrl": "https://harithaharan36-ai.github.io/aiweb/",
+      "exactUrl": true,
+      "newTab": true,
+      "openerIsNull": true,
+      "title": "AI Quest Academy – Complete AI & ML Learning Platform",
+      "headings": [
+        "Complete AI & MLLearning Platform",
+        "🎓 Claim Your Certificate!"
+      ]
+    }
+  ]
+}

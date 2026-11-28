@@ -1,0 +1,26 @@
+[
+  {
+    "id": "life-beyond-the-classroom",
+    "source": "d29b8a1c-47b1-4e74-ad69-087cee928e21.png",
+    "image": "/projects/posters/life-beyond-the-classroom.png",
+    "sha256": "f47e5bc1924185f94d1cbe6c5261488a4feac97f7970797896a48bb1244d45ca"
+  },
+  {
+    "id": "prompt-to-prototype",
+    "source": "To (7).png",
+    "image": "/projects/posters/prompt-to-prototype.png",
+    "sha256": "829d523820e7146289c0b431aa9e921317a6c237112f71e690e545053f989e6d"
+  },
+  {
+    "id": "electro-enigma",
+    "source": "IEEE Student Branch.jpg",
+    "image": "/projects/posters/electro-enigma.jpg",
+    "sha256": "15eacbbf80a628f0a1a596380cc399716dcbaef51d643d5ae63d553d6c0aa9fe"
+  },
+  {
+    "id": "ieee-inaugural-2026",
+    "source": "IEEE.png",
+    "image": "/projects/posters/ieee-inaugural-2026.png",
+    "sha256": "16cb4e25478d94faa76efc16b78089738b537c18911f67303b4de78e8ccad418"
+  }
+]

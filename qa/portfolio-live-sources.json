@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hs-web-studio",
+    "url": "https://hs-web-studio-zda.caffeine.xyz/",
+    "finalUrl": "https://hs-web-studio-zda.caffeine.xyz/",
+    "status": 200,
+    "title": "",
+    "heading": [
+      "Your Vision, Our Expertise — Custom Websites Built for You",
+      "We Build & Deliver Your Perfect Website",
+      "Projects We've Built for Clients",
+      "Meet Our Dream Team",
+      "Ready to Start Your Project?"
+    ]
+  },
+  {
+    "id": "positive-vibe",
+    "url": "https://subahariharanhspositivevibe.lovable.app/",
+    "finalUrl": "https://subahariharanhspositivevibe.lovable.app/",
+    "status": 200,
+    "title": "Lovable App",
+    "heading": [
+      "HS Positive Vibe",
+      "Welcome to HS Positive Vibe"
+    ]
+  },
+  {
+    "id": "waste2worth",
+    "url": "https://waste2worth.youware.app/",
+    "finalUrl": "https://waste2worth.youware.app/",
+    "status": 403,
+    "title": "Just a moment...",
+    "heading": [
+      "waste2worth.youware.app",
+      "Performing security verification",
+      "Verification successful. Waiting for waste2worth.youware.app to respond"
+    ]
+  },
+  {
+    "id": "ai-web-project",
+    "url": "https://harithaharan36-ai.github.io/aiweb/",
+    "finalUrl": "https://harithaharan36-ai.github.io/aiweb/",
+    "status": 200,
+    "title": "AI Quest Academy – Complete AI & ML Learning Platform",
+    "heading": [
+      "Complete AI & MLLearning Platform",
+      "🎓 Claim Your Certificate!"
+    ]
+  }
+]
